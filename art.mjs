@@ -4,7 +4,7 @@ const wrap=(vb,label,b)=>`<svg class="art" viewBox="0 0 ${vb}" role="img" aria-l
 const card=(x,y,w,h,f='#fff',r=18)=>`<rect x="${x+5}" y="${y+10}" width="${w}" height="${h}" rx="${r}" fill="#0b0d24" opacity=".28"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}"/>`;
 const line=(d,c='#fff',w=4,x='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${x}/>`;
 const dot=(x,y,c='#ffc58a')=>`<circle cx="${x}" cy="${y}" r="8" fill="${c}"/>`;
-const go=(d,t=2.6,b=0,c='#fff')=>`<circle r="7" fill="${c}"><animateMotion dur="${t}s" begin="${b}s" repeatCount="indefinite" path="${d}"/></circle>`;
+const go=(d,t=2.6,b=0,c='#fff')=>`<circle r="7" fill="${c}"><animateMotion dur="${t}s" begin="-${b}s" repeatCount="indefinite" path="${d}"/></circle>`;
 export const seo=wrap('720 440','Customers ask Google, ChatGPT or Gemini, reach the website, and send an enquiry',
  [['Google search',50,'g'],['ChatGPT',175,'c'],['Gemini',300,'s']].map(([t,y,k])=>card(8,y,262,86)+(
   k=='g'?`<circle cx="62" cy="${y+40}" r="15" fill="none" stroke="#2b4aa8" stroke-width="6"/>${line(`M73 ${y+52}l12 12`,'#2b4aa8',7)}`:
