@@ -1,0 +1,6 @@
+dist/
+preview/
+node_modules/
+.env*
+pages.json
+.vercel

@@ -1,7 +1,33 @@
-# Muaz Bhutta: portfolio
+# Muaz Bhutta: website
 
-Portfolio of Muhammad Muaz Bhutta, IT Specialist and AI-assisted Developer in Jeddah, Saudi Arabia.
+Website of Muhammad Muaz Bhutta, web and app developer, SEO and IT specialist in Jeddah, Saudi Arabia. It has services, client work, a page for employers, an Arabic page and an AI assistant.
 
-It covers five live systems (KBH Records, Al-Saleem Transport, Kashfi, M.W. & Co. and UGC Malaikeeeh), networking projects, experience, education and skills.
+## Change the words
 
-A static site: `index.html`, `img/` and `fonts/`. There is no build step. Screenshots of private systems use sample data only.
+All text is in `content.mjs`. The pages, the search data and the assistant read the same file, so a fact is changed once.
+
+## Run it
+
+```bash
+npm run build   # makes dist/
+npm test        # checks every page, link, title and the assistant
+npm start       # http://localhost:3000
+```
+
+No packages are needed. Node 20 or newer.
+
+## Put it live on Vercel
+
+1. Import this repository. The settings come from `vercel.json`.
+2. In Settings, Environment Variables, add:
+
+| Name | Needed | What it is |
+| --- | --- | --- |
+| `GEMINI_API_KEY` | For the assistant | Key from Google AI Studio. Without it, the assistant gives ready-made answers. |
+| `GEMINI_MODEL` | No | A model to try first. If a model is retired, the next one in the list is used. |
+| `SITE_URL` | When you add a domain | The public address, for example `https://example.com`. Until then the Vercel address is used. |
+
+3. Redeploy after changing a variable.
+4. Add the site to Google Search Console and Bing Webmaster Tools, and submit `/sitemap.xml`.
+
+App screens show the real products, filled with sample data.

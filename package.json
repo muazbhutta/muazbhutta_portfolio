@@ -1,0 +1,1 @@
+{ "name": "muaz-bhutta-site", "private": true, "type": "module", "engines": { "node": ">=20" }, "scripts": { "build": "node build.mjs", "start": "node dev.mjs", "test": "node test.mjs" } }
