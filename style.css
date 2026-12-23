@@ -71,3 +71,15 @@ h2{font-size:clamp(31px,4vw,52px);line-height:1.08;letter-spacing:-.026em;font-w
 .fan .ph:nth-child(1),.fan .ph:nth-child(5){display:none}.p,.s{border-radius:22px}.v-kbh .win{width:150%}.v-kbh .v{height:300px;overflow:hidden}.v-kbh .ph{width:39%;top:12%}.v-kas .v{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;height:340px}.v-kas .v .ph:nth-child(-n+2){display:none}.v-als .v{height:320px}.v-als .a{width:92%}.v-als .b{width:96%;right:-22%;top:42%}.sm .v{height:250px}.sm .win{width:135%}.sm .ph{width:36%}.case.sm .win{width:120%}.case.sm .ph{width:34%}.sa .fanw{height:250px}.sa .fanp{height:330px}.foot{padding-bottom:110px}.f{gap:12px}.f .n{font-size:30px}.f dd{font-size:15px}.case.v-oss .v{padding-bottom:40px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.s{transition:none}.s:hover{transform:none}}
 @media print{.cb,.cw,.top,.end{display:none}}
+
+.who:has(.av){display:flex;align-items:center;gap:14px;text-align:start}.av{width:72px;height:72px;border-radius:50%;object-fit:cover;flex:none;border:3px solid #f3b79a}.hero .who:has(.av){justify-content:center}.ways .av{width:120px;height:120px;margin-bottom:18px}
+.me{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:center}.face{width:100%;max-width:440px;height:auto;border-radius:28px;justify-self:end;display:block}.band.me p{max-width:56ch;margin-top:16px}.band.me .btns{margin-top:28px}
+.mast.me{text-align:start;padding-bottom:48px}.mast.me .crumb,.mast.me .btns,.tags{justify-content:flex-start}.mast.me h1,.mast.me .lead{margin-inline:0}.tags{list-style:none;display:flex;flex-wrap:wrap;gap:8px 26px;padding:0;margin:20px 0 0;font-weight:600;color:#ffd9bd}
+@media(max-width:800px){.me{grid-template-columns:minmax(0,1fr)}.face{justify-self:start;max-width:230px;border-radius:22px}}
+@media(max-width:800px){.mast.me{background-image:linear-gradient(#0b0d24b8,#0b0d24b8),url(img/night-m.webp);background-size:auto,auto 820px;background-position:0 0,50% 0;background-repeat:no-repeat}.mast.me .face{max-width:190px}}
+
+.mast.me{background-image:linear-gradient(90deg,#0b0d2400,#0b0d24c7 46%),url(img/night.webp);background-size:auto,max(100%,1500px) auto;background-position:0 0,50% 0;background-repeat:no-repeat}
+@media(max-width:800px){.mast.me{background-image:linear-gradient(#0b0d24b8,#0b0d24b8),url(img/night-m.webp);background-size:auto,auto 820px}}
+@media(max-width:640px){.res.r2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:350px){.top nav{gap:0;justify-content:space-between}.top nav a{font-size:14px;padding-inline:4px}}
+.now .pic img{object-position:0 0}
