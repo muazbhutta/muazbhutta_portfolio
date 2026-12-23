@@ -1,6 +1,6 @@
 # Muaz Bhutta: website
 
-Website of Muhammad Muaz Bhutta, web and app developer, SEO and IT specialist in Jeddah, Saudi Arabia. It has services, client work, a page for employers, an Arabic page and an AI assistant.
+Website of Muhammad Muaz Bhutta, AI automation developer and IT specialist. It has services, client work, a page for employers, Arabic pages and an AI assistant.
 
 ## Change the words
 
@@ -14,7 +14,7 @@ npm test        # checks every page, link, title and the assistant
 npm start       # http://localhost:3000
 ```
 
-No packages are needed. Node 20 or newer.
+No packages are needed. Node 20 or newer. After changing a page title, run `npm start` on port 3001 and `node tools/og.cjs` to redraw the share images (this one needs Playwright).
 
 ## Put it live on Vercel
 
