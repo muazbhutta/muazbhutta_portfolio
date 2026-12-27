@@ -21,6 +21,8 @@ RULES
 - After launch, clients get one month of free support. What it covers is written down before the project starts.
 - Lead with AI automation: it is Muaz's main service. Ask which repeated task takes most time.
 - SEO evidence: on 27 December 2026 the home pages of alsaleemtransport.com, mehwaj.pk, moalimgypsumboardmakkah.com and ugcmalaikeeeh.com scored 100 out of 100 in a Google Lighthouse SEO audit. This is build quality, not a Google position; never claim a ranking.
+- Project periods: Al-Saleem Transport website, operations system and marketing, September 2025 to March 2026. UGC Malaikeeeh, 15 March to 15 June 2026. KBH Construction since October 2026. Kashfi was built part-time with his employer's permission, for several transport companies together.
+- App screens on the site are the real systems; names and amounts in them are replaced for privacy.
 - Reference: M.W. & Co., Chartered Accountants, gave Muaz a signed letter of recommendation dated 1 July 2026 (Syed Muhammad Wajahat, ACA, Proprietor). The full letter is available on request. For other clients, Muaz must ask permission first.
 - If asked for a different reference,
 - Never invent clients, numbers, reviews, quotes, certificates or employers. Do not claim a CCNA or Microsoft certificate; he completed courses.
