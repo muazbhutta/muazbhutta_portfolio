@@ -194,7 +194,7 @@ export const homeFaq = [
 ];
 export const howWe = [['You tell me the problem','A few sentences on WhatsApp, in English, Urdu or Arabic.'],['We agree it in writing','Scope, price, payment steps and delivery date, set to fit your project.'],['I build and test it','In small parts, with automated tests and a second check for mistakes.'],['Launch and support','You own the domain, hosting access and content, and get one month of free support.']];
 export const home = {
-  name: me.name, role: me.role, h1: 'AI automation that takes paperwork off your team',
+  name: me.name, role: me.role, h1: 'AI automation that does your team’s repeated work',
   lead: 'I build AI automation for companies. It reads documents, answers customers and brings in clients. The apps, websites and SEO around it come from me too.',
   b1: 'Automate my business', b2: 'Hiring? See my profile', promise: 'Scope, price and delivery date in writing before work starts. One month of free support.', waProject: 'Hello Muaz, I would like to automate this in my business: ',
   stripT: 'AI automation in four steps: passport photo to trip papers', stripS: 'From Kashfi, an app I built for transport companies. The passenger shown is an example.',
@@ -231,7 +231,7 @@ export const nets = [['WireGuard peer API','WG-API','Creates a VPN user with fre
 export const ar = {
   title: 'أتمتة بالذكاء الاصطناعي ومواقع وسيو قوي | معاذ بهوتا',
   desc: 'أتمتة أعمال الشركات بالذكاء الاصطناعي: قراءة المستندات، ومساعدات محادثة، وتطبيقات، ومواقع بسيو قوي لجوجل وشات جي بي تي، لعملاء في أي بلد.',
-  name: 'معاذ بهوتا', role: 'مطور أتمتة بالذكاء الاصطناعي ومتخصص في تقنية المعلومات', h1: 'أتمتة بالذكاء الاصطناعي تخلّص فريقك من الأعمال الورقية',
+  name: 'معاذ بهوتا', role: 'مطور أتمتة بالذكاء الاصطناعي ومتخصص في تقنية المعلومات', h1: 'أتمتة بالذكاء الاصطناعي تنجز أعمال فريقك المتكررة',
   lead: 'أبني للشركات أتمتة بالذكاء الاصطناعي تقرأ المستندات وتجيب العملاء وتجلب عملاء جدد، مع التطبيقات والمواقع والسيو.',
   b1: 'أتمت أعمال شركتي', b2: 'لأصحاب العمل: ملفي المهني', promise: 'النطاق والسعر وموعد التسليم كتابةً قبل البدء، مع شهر من الدعم المجاني.', waProject: 'السلام عليكم معاذ، أريد أتمتة هذا العمل في شركتي: ',
   stripT: 'الأتمتة في أربع خطوات: من صورة الجواز إلى أوراق الرحلة', stripS: 'من تطبيق كشفي الذي بنيته لشركات النقل. الراكب المعروض مثال.',
