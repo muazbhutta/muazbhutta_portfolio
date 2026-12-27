@@ -5,7 +5,7 @@ import fs from 'node:fs';import path from 'node:path';import crypto from 'node:c
 const sums={},stamp=h=>h.replace(/\b(?:img|og|cv)\/[\w-]+\.(?:webp|jpg|png|svg|pdf)(?!\?)/g,u=>{const p='assets/'+u;if(!fs.existsSync(p))return u;return u+'?v='+(sums[u]??=crypto.createHash('md5').update(fs.readFileSync(p)).digest('hex').slice(0,8))});
 import {me,services,work,svc10,sectors,homeFaq,howWe,steps,jobs,skills,edu,nets,home,ar,arp,letter,said} from './content.mjs';
 const PREVIEW=process.argv.includes('--preview'),OUT=PREVIEW?'preview':'dist';
-const SITE=(process.env.SITE_URL||(process.env.VERCEL_PROJECT_PRODUCTION_URL?'https://'+process.env.VERCEL_PROJECT_PRODUCTION_URL:'http://localhost:3000')).replace(/\/$/,'');
+const SITE=(process.env.SITE_URL||(process.env.VERCEL?'https://www.muazbhutta.com':'http://localhost:3000')).replace(/\/$/,'');
 const DATE=new Date().toISOString().slice(0,10);
 const e=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const WA=t=>`https://wa.me/${me.wa}?text=${encodeURIComponent(t)}`;
