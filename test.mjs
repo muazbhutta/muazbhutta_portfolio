@@ -8,9 +8,10 @@ for(const f of files){const h=H[f],g=r=>h.match(r)?.[1];const t=g(/<title>([^<]+
  ok((h.match(/<h1/g)||[]).length===1,f+' h1 count');ok(/rel="canonical"/.test(h),f+' canonical');ok(!/<img(?![^>]*alt=)/.test(h),f+' alt');
  let L=0;for(const m of h.matchAll(/<h([1-6])/g)){ok(+m[1]<=L+1,f+` heading jumps to h${m[1]}`);L=+m[1]}
  try{JSON.parse(g(/ld\+json">(.+?)<\/script>/s))}catch{ok(false,f+' json-ld')}
+ ok(!/\b(?:img|og|cv)\/[\w-]+\.(?:webp|jpg|png|pdf)(?!\?v=[0-9a-f]{8})/.test(h),f+' picture or CV without a version');
  ok(!/undefined|\[object/i.test(h),f+' unwanted word');
- for(const [,u] of h.matchAll(/(?:href|src)="([^"]+)"/g)){if(/^(https?:|mailto:|tel:|data:)/.test(u))continue;const [p,a]=u.split('#');let q=p===''?f:p.startsWith('/')?'dist'+p:path.join(path.dirname(f),p);if(fs.existsSync(q)&&fs.statSync(q).isDirectory())q=path.join(q,'index.html');ok(fs.existsSync(q),f+' broken link '+u);if(a&&ids[q])ok(ids[q].has(a),f+' missing anchor '+u)}
- const og=g(/og:image" content="[^"]*(\/og\/[^"]+)/);if(!f.endsWith('404.html'))ok(fs.existsSync('dist'+og),f+' share image '+og)}
+ for(const [,u] of h.matchAll(/(?:href|src)="([^"]+)"/g)){if(/^(https?:|mailto:|tel:|data:)/.test(u))continue;const [p0,a]=u.split('#'),p=p0.split('?')[0];let q=p===''?f:p.startsWith('/')?'dist'+p:path.join(path.dirname(f),p);if(fs.existsSync(q)&&fs.statSync(q).isDirectory())q=path.join(q,'index.html');ok(fs.existsSync(q),f+' broken link '+u);if(a&&ids[q])ok(ids[q].has(a),f+' missing anchor '+u)}
+ const og=g(/og:image" content="[^"]*(\/og\/[^"]+)/);if(!f.endsWith('404.html'))ok(fs.existsSync('dist'+og.split('?')[0]),f+' share image '+og)}
 const sm=fs.readFileSync('dist/sitemap.xml','utf8');ok((sm.match(/<loc>/g)||[]).length===files.length-1,'sitemap count');
 // assistant
 let mode='ok',seen=[];const fake=http.createServer(async(q,r)=>{let b='';for await(const c of q)b+=c;seen.push({u:q.url,k:q.headers['x-goog-api-key'],b:JSON.parse(b)});const first=q.url.includes('3.5-flash-lite');if(mode==='down'||(mode==='retired'&&first)){r.statusCode=404;return r.end('{}')}r.end(JSON.stringify({candidates:[{content:{parts:mode==='empty'?[]:[{text:'thinking',thought:true},{text:'**Hello** from '+(first?'A':'B')}]}}]}))}).listen(0);

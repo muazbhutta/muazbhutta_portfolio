@@ -1,6 +1,8 @@
 // Builds the whole site into dist/. No packages needed: `node build.mjs`.
 // The public address comes from SITE_URL, or from Vercel's own production domain.
-import fs from 'node:fs';import path from 'node:path';
+import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';
+// A changed picture or CV gets a new address, so browsers never show a saved old copy.
+const sums={},stamp=h=>h.replace(/\b(?:img|og|cv)\/[\w-]+\.(?:webp|jpg|png|svg|pdf)(?!\?)/g,u=>{const p='assets/'+u;if(!fs.existsSync(p))return u;return u+'?v='+(sums[u]??=crypto.createHash('md5').update(fs.readFileSync(p)).digest('hex').slice(0,8))});
 import {me,services,work,svc10,sectors,homeFaq,howWe,steps,jobs,skills,edu,nets,home,ar,arp,letter,said} from './content.mjs';
 const PREVIEW=process.argv.includes('--preview'),OUT=PREVIEW?'preview':'dist';
 const SITE=(process.env.SITE_URL||(process.env.VERCEL_PROJECT_PRODUCTION_URL?'https://'+process.env.VERCEL_PROJECT_PRODUCTION_URL:'http://localhost:3000')).replace(/\/$/,'');
@@ -68,7 +70,7 @@ ${top(o)}
 <main id="main">${body}</main>
 ${foot()}${o.nobar?'':bar()}
 <script src="${up()}app.js" defer data-lang="${o.lang||'en'}" data-api="${PREVIEW?'':'/api/chat/'}"></script></body></html>`;
- const f=path.join(OUT,p,'index.html');fs.mkdirSync(path.dirname(f),{recursive:true});fs.writeFileSync(f,html)}
+ const f=path.join(OUT,p,'index.html');fs.mkdirSync(path.dirname(f),{recursive:true});fs.writeFileSync(f,PREVIEW?html:stamp(html))}
 fs.rmSync(OUT,{recursive:true,force:true});fs.mkdirSync(OUT);fs.cpSync('assets',OUT,{recursive:true});for(const f of['style.css','app.js'])fs.copyFileSync(f,path.join(OUT,f));
 
 /* Home, in English and Arabic */
@@ -128,7 +130,7 @@ const k=T.contact;page('ar/contact/',{title:k.title,desc:k.desc,h1:k.h1,lang:'ar
 const g=T.work,ks=Object.keys(T.cases);ks.forEach((s,i)=>{const w=T.cases[s],en=byS(s),nx=ks[(i+1)%ks.length],n=T.cases[nx],c=[[g.crumb,'ar/#work'],[w.name,A(W(s))]];
 page(A(W(s)),{title:w.title,desc:w.desc,h1:w.h,lang:'ar',nav:'ar/#work',ld:()=>[crumbLd(c),{'@type':'CreativeWork','@id':SITE+'/'+A(W(s))+'#work',name:w.name,headline:w.h,description:w.desc,inLanguage:'ar',creator:{'@id':PID},...(en.url?{url:en.url}:{})}],body:()=>head(c,w.h,w.d,`<p class="by">${w.by}${w.role?` <b>${w.role}</b>`:''}</p>${en.url?`<div class="btns"><a class="btn" href="${en.url}">${g.visit} <span dir="ltr">${en.host}</span></a></div>`:''}`)+`<section class="w tight">${shot(s,1)}</section><section class="sec w story"><div class="cols"><h2>${g.prob}</h2><p class="big">${w.problem}</p></div><div class="cols"><h2>${g.built}</h2><ul class="ticks">${w.built.map(x=>`<li>${x}</li>`).join('')}</ul>${second(s)}</div><div class="cols"><h2>${g.res}</h2><div><p class="big">${w.result}</p>${facts([['الفترة',w.when],[g.nums,w.nums.join('<br>')],[g.stack,w.stack||`<span dir="ltr">${en.stack}</span>`]])}${s==='kbh-records'?`<p class="soft sm">${g.priv}</p>`:''}</div></div>${s==='kbh-records'?says(['kbh'],0):s==='al-saleem-transport'?says(['als'],0):''}</section><a class="next w" href="${L(A(W(nx)))}"><span>${g.next}</span><b>${n.name}: ${n.h}</b>${arrow}</a>${end(g.endT,g.endS,`السلام عليكم معاذ، رأيت مشروع ${w.name} وأحتاج شيئًا مشابهًا: `).replace('</p></div><div class="btns">',s==='kbh-records'?`</p><p class="hl"><a href="${L('ar/hire-me/')}">${ar.b2}</a></p></div><div class="btns">`:'</p></div><div class="btns">')}`})})}
 page('404/',{title:'Page not found | Muaz Bhutta',desc:'This page does not exist. Go to the home page, services or work.',h1:'This page does not exist',noindex:true,body:()=>head(null,'This page does not exist','The link may be old. These will get you back on track.',`<div class="btns"><a class="btn" href="${PREVIEW?L(''):'/'}">Go to the home page</a><a class="btn o" href="${PREVIEW?L('services/'):'/services/'}">See services</a></div>`)});
-if(!PREVIEW){let h=fs.readFileSync('dist/404/index.html','utf8').replaceAll('"../','"/');fs.writeFileSync('dist/404.html',h);fs.rmSync('dist/404',{recursive:true})}
+if(!PREVIEW){let h=fs.readFileSync('dist/404/index.html','utf8').replaceAll('"../','"/').replaceAll('og/404.jpg',stamp('og/home.jpg'));fs.writeFileSync('dist/404.html',h);fs.rmSync('dist/404',{recursive:true})}
 const pub=pages.filter(p=>!p.noindex);
 fs.writeFileSync(OUT+'/sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${pub.map(p=>`<url><loc>${SITE}/${p.p}</loc><lastmod>${DATE}</lastmod>${(x=>PAIR.includes(x)?`<xhtml:link rel="alternate" hreflang="en" href="${SITE}/${x}"/><xhtml:link rel="alternate" hreflang="ar" href="${SITE}/ar/${x}"/>`:'')(p.lang==='ar'?p.p.slice(3):p.p)}</url>`).join('\n')}\n</urlset>\n`);
 fs.writeFileSync(OUT+'/robots.txt',`# Search engines and AI assistants are welcome.\nUser-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: ${SITE}/sitemap.xml\n`);
