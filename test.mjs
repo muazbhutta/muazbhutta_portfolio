@@ -13,7 +13,7 @@ for(const f of files){const h=H[f],g=r=>h.match(r)?.[1];const t=g(/<title>([^<]+
  const og=g(/og:image" content="[^"]*(\/og\/[^"]+)/);if(!f.endsWith('404.html'))ok(fs.existsSync('dist'+og),f+' share image '+og)}
 const sm=fs.readFileSync('dist/sitemap.xml','utf8');ok((sm.match(/<loc>/g)||[]).length===files.length-1,'sitemap count');
 // assistant
-let mode='ok',seen=[];const fake=http.createServer(async(q,r)=>{let b='';for await(const c of q)b+=c;seen.push({u:q.url,k:q.headers['x-goog-api-key'],b:JSON.parse(b)});const first=q.url.includes('2.5-flash-lite');if(mode==='down'||(mode==='retired'&&first)){r.statusCode=404;return r.end('{}')}r.end(JSON.stringify({candidates:[{content:{parts:mode==='empty'?[]:[{text:'thinking',thought:true},{text:'**Hello** from '+(first?'A':'B')}]}}]}))}).listen(0);
+let mode='ok',seen=[];const fake=http.createServer(async(q,r)=>{let b='';for await(const c of q)b+=c;seen.push({u:q.url,k:q.headers['x-goog-api-key'],b:JSON.parse(b)});const first=q.url.includes('3.5-flash-lite');if(mode==='down'||(mode==='retired'&&first)){r.statusCode=404;return r.end('{}')}r.end(JSON.stringify({candidates:[{content:{parts:mode==='empty'?[]:[{text:'thinking',thought:true},{text:'**Hello** from '+(first?'A':'B')}]}}]}))}).listen(0);
 await new Promise(r=>fake.once('listening',r));process.env.GEMINI_BASE='http://127.0.0.1:'+fake.address().port;delete process.env.GEMINI_API_KEY;console.error=()=>{};
 const {default:chat,prompt}=await import('./api/chat.js');
 const call=async(body,h={},method='POST',ip='1')=>{let c,o;await chat({method,body,headers:{host:'site.test','x-forwarded-for':ip,...h}},{setHeader(){},status(x){c=x;return this},json(x){o=x}});return[c,o]};
