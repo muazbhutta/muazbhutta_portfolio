@@ -109,3 +109,7 @@ section>.fx{margin-top:40px}
 @media(max-width:760px){.rec{padding:26px 20px}.rec blockquote{font-size:21px;line-height:31px}.all+.rec{margin-top:40px}.rtl .rec blockquote{font-size:20px;line-height:36px}.story .rec{margin-bottom:32px}}
 .jobs+.rec{margin-top:16px}
 @media(max-width:1023px){.sg,.n2 .sg{grid-template-columns:minmax(0,1fr)}}@media(max-width:760px){.says{margin-top:40px}.sg{gap:16px}.sg figure{padding:22px 20px}.sg blockquote,.n1 .sg blockquote{font-size:19px;line-height:29px}.rtl .sg blockquote{line-height:34px}}
+
+/* Links to every main page */
+.fl{border-top:1px solid var(--line);padding-block:56px 40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:36px 40px}.fl h2{font-size:17px;line-height:26px;font-weight:600;letter-spacing:0;margin-bottom:10px}.fl a{display:inline-block;padding:7px 0;font-size:16px;line-height:24px;color:var(--soft);text-decoration:none}.fl a:hover{color:var(--ac);text-decoration:underline;text-underline-offset:5px}.rtl .fl h2{line-height:32px}
+@media(max-width:760px){.fl{padding-block:40px 28px;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px 20px}.fl a{padding:9px 0}}

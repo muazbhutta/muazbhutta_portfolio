@@ -1,6 +1,7 @@
 // The site assistant. Runs on the server, so the Gemini key never reaches the browser.
 // Set GEMINI_API_KEY in Vercel. GEMINI_MODEL is optional; if a model is retired, the next one is tried.
 import { me, services, work, homeFaq, aiWork, jobs, skills, edu, steps } from '../content.mjs';
+import { landing } from '../seo.mjs';
 const MODELS = [...new Set([process.env.GEMINI_MODEL, 'gemini-3.5-flash-lite', 'gemini-flash-lite-latest', 'gemini-3.8-flash'].filter(Boolean))];
 const LIMIT = 12, WINDOW = 60_000, hits = new Map();
 const limited = ip => { const now = Date.now(), r = (hits.get(ip) || []).filter(t => now - t < WINDOW); r.push(now); hits.set(ip, r); if (hits.size > 3000) for (const [k, v] of hits) if (now - v.at(-1) > WINDOW) hits.delete(k); return r.length > LIMIT };
@@ -44,6 +45,8 @@ Contact: WhatsApp ${me.tel} (WhatsApp only: normal phone calls do not work on th
 Two sides, keep them apart: (1) services for businesses, provided remotely to any country; Muaz is from Pakistan. (2) full-time employment: he is new to the Saudi job market, is in Saudi Arabia with a transferable iqama, wants a good long-term role, can join with 15 days' notice, and is open to any city.
 Services:
 ${services.map(s => `- ${s.nav}: ${s.card} Includes: ${s.get.map(g => g[0]).join('; ')}.`).join('\n')}
+By business:
+${landing.filter(x => x.lang !== 'ar' && !x.guide).map(x => `- ${x.nav}: ${x.card}`).join('\n')}
 Service questions:
 ${services.flatMap(s => s.faq).map(([a, b]) => `- ${a} ${b}`).join('\n')}
 Client work:
