@@ -2,7 +2,7 @@
 export const me = {
   name: 'Muhammad Muaz Bhutta', short: 'Muaz Bhutta',
   role: 'AI automation developer and IT specialist',
-  email: 'muazbhutta599@gmail.com', tel: '+966 50 068 9196', wa: '966500689196',
+  email: 'muazbhutta599@gmail.com', tel: '+966 57 467 1764', wa: '966574671764',
   linkedin: 'https://www.linkedin.com/in/muhammad-muaz-bhutta-5b6006201', gh: 'https://github.com/muazbhutta/',
 };
 

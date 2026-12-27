@@ -1,6 +1,6 @@
 /* Contact form and the site assistant. No tracking, no cookies. */
 {
-const me=document.currentScript,API=me.dataset.api,AR=me.dataset.lang==='ar',WA='966500689196';
+const me=document.currentScript,API=me.dataset.api,AR=me.dataset.lang==='ar',WA='966574671764';
 const wa=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
 const f=document.getElementById('cf');
 if(f)f.addEventListener('submit',ev=>{ev.preventDefault();const g=n=>f.elements[n].value.trim();
