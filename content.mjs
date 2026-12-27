@@ -309,3 +309,17 @@ export const letter = {
   en: { t: 'Recommended by a client', q: 'Based on our experience, we highly recommend Mr. Muaz Bhutta and his team to any organisation seeking reliable, competent and professional IT and website development services.', q2: 'He took the time to understand the requirements of a professional services firm and translated them into a clean, well-structured website that presents our firm and services clearly to our clients.', q3: 'Mr. Muaz designed and developed the official website of M.W. & Co. Chartered Accountants, www.mehwaj.pk, and continues to provide ongoing technical support to our firm.', who: 'Syed Muhammad Wajahat, ACA', of: 'Proprietor, M.W. & Co., Chartered Accountants', src: 'From a signed letter of recommendation, 1 July 2026. The full letter is available on request.' },
   ar: { t: 'توصية من عميل', q2: 'خصص وقتًا لفهم متطلبات مكتب خدمات مهنية، وترجمها إلى موقع نظيف ومنظم يعرض مكتبنا وخدماتنا بوضوح لعملائنا.', q: 'بناءً على تجربتنا، نوصي بشدة بالسيد معاذ بهوتا وفريقه لأي جهة تبحث عن خدمات موثوقة وكفؤة ومهنية في تقنية المعلومات وتطوير المواقع.', q3: 'صمم السيد معاذ وطوّر الموقع الرسمي لمكتب M.W. & Co. للمحاسبة القانونية، www.mehwaj.pk، ولا يزال يقدم الدعم التقني المستمر لمكتبنا.', who: 'سيد محمد وجاهت، ACA', of: 'مالك مكتب M.W. & Co. للمحاسبة القانونية', src: 'مترجم من خطاب توصية موقّع بتاريخ 1 يوليو 2026. الخطاب الكامل متاح عند الطلب.' },
 };
+
+/* Recommendations from the companies he worked for. English is word for word from their letters; Arabic is a translation. */
+export const said = {
+  en: { t: 'What the companies say',
+    kbh: ['The app has made it easier for us to see where company cash is and to find a bill when we need it. Mr. Muaz listens to how the work is really done, and then builds something that people can use.','Muhammad Saleem Hashmi','CEO, KBH Construction Company'],
+    als: ['We would be glad to work with Mr. Muaz again, and we recommend him to any company that needs a website, a business system or AI automation.','Waqas Saleem','CEO, Al-Saleem Transport'],
+    mw: [letter.en.q2,letter.en.who,letter.en.of],
+    role: ['I recommend him for IT support, systems and AI automation roles.','Muhammad Saleem Hashmi','CEO, KBH Construction Company'], src: 'From their letters of recommendation, 2026.' },
+  ar: { t: 'ماذا تقول الشركات',
+    kbh: ['سهّل علينا التطبيق معرفة أين يوجد نقد الشركة والعثور على أي فاتورة عند الحاجة. يستمع السيد معاذ إلى طريقة سير العمل فعليًا، ثم يبني شيئًا يستطيع الناس استخدامه.','محمد سليم هاشمي','الرئيس التنفيذي، شركة KBH للمقاولات'],
+    als: ['يسعدنا العمل مع السيد معاذ مرة أخرى، ونوصي به لأي شركة تحتاج إلى موقع أو نظام أعمال أو أتمتة بالذكاء الاصطناعي.','وقاص سليم','الرئيس التنفيذي، السليم للنقل'],
+    mw: [letter.ar.q2,letter.ar.who,letter.ar.of],
+    role: ['أوصي به لوظائف الدعم التقني والأنظمة والأتمتة بالذكاء الاصطناعي.','محمد سليم هاشمي','الرئيس التنفيذي، شركة KBH للمقاولات'], src: 'مترجم من خطابات التوصية، 2026.' },
+};
