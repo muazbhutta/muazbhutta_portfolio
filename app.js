@@ -60,13 +60,15 @@ const RU=/\b(hai|hain|kya|kitna|kitne|kitni|mujhe|muhja|chahiye|chahye|karna|kar
 const local=t=>{const ru=RU.test(t),ar=/[\u0600-\u06FF]/.test(t),m=K.filter(k=>k[0].test(t)).slice(0,1),old=K.length-U.length;
   if(!m.length)return ar?'أساعد في خدمات تقنية المعلومات والذكاء الاصطناعي فقط. إن كان عملك تقنيًا فراسل معاذ على واتساب.':ru?'Main sirf IT aur AI services mein madad karta hoon. IT ka koi bhi kaam ho to Muaz ko WhatsApp par chhota sa message bhej dein.':'I help with IT and AI services only. If it is an IT job, Muaz can very likely do it: send him a short message on WhatsApp.';
   return m.map(k=>ar?k[2]:ru?(k[3]||U[K.indexOf(k)-old]):k[1]).join('\n\n')};
-async function ask(t){t=t.trim();if(!t||busy)return;busy=true;s.disabled=true;l.querySelector('.cs')?.remove();i.value='';log.push({role:'user',text:t});say('u',t);const p=say('b',X.wait);let r='',link='';
+async function ask(t,tap){t=t.trim();if(!t||busy)return;busy=true;s.disabled=true;l.querySelector('.cs')?.remove();i.value='';log.push({role:'user',text:t});const mine=say('u',t);const p=say('b',X.wait);let r='',link='';
   try{if(!API)throw 0;const c=new AbortController(),to=setTimeout(()=>c.abort(),20000);const res=await fetch(API,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({messages:log.slice(-10)}),signal:c.signal});clearTimeout(to);const d=await res.json();if(!d.reply)throw 0;r=d.reply}catch{r=local(t);link='Hello Muaz, '+t}
-  p.remove();say('b',r,link||(/whatsapp|واتس|واٹس/i.test(r)?'Hello Muaz, '+t:''));log.push({role:'model',text:r});keep();busy=false;s.disabled=false;i.focus({preventScroll:true})}
-say('b',X.hi);if(log.length)log.forEach(m=>say(m.role==='user'?'u':'b',m.text));else{const c=el('div','cs');X.s.forEach(t=>{const o=el('button','',t);o.type='button';o.onclick=()=>ask(t);c.append(o)});l.append(c)}
+  p.remove();say('b',r,link||(/whatsapp|واتس|واٹس/i.test(r)?'Hello Muaz, '+t:''));l.scrollTop+=mine.getBoundingClientRect().top-l.getBoundingClientRect().top-14;log.push({role:'model',text:r});keep();busy=false;s.disabled=false;if(!tap)i.focus({preventScroll:true})}
+say('b',X.hi);if(log.length)log.forEach(m=>say(m.role==='user'?'u':'b',m.text));else{const c=el('div','cs');X.s.forEach(t=>{const o=el('button','',t);o.type='button';o.onclick=()=>ask(t,1);c.append(o)});l.append(c)}
 q.addEventListener('submit',ev=>{ev.preventDefault();ask(i.value)});}
 /* Phone bar: shown between the first screen and the contact section */
 const bar=document.getElementById('bar');if(bar){const seen=new Set(),io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));bar.classList.toggle('on',!seen.size)});document.querySelectorAll('.hero .btns,.ph .btns,#chat,#employers .btns,#contact').forEach(n=>io.observe(n))}
+/* Link block above the footer: open on computers, folded on phones */
+if(matchMedia('(max-width:760px)').matches)document.querySelectorAll('.fl details').forEach(d=>d.open=false);else document.querySelectorAll('.fl summary').forEach(d=>d.tabIndex=-1);
 document.addEventListener('click',e=>{const m=document.querySelector('.menu[open]');if(m&&!m.contains(e.target))m.open=false});
 document.querySelectorAll('.menu a').forEach(n=>n.addEventListener('click',()=>n.closest('details').open=false));
 /* Live check of the client sites */
