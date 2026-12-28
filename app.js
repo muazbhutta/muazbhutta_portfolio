@@ -4,7 +4,7 @@ const me=document.currentScript,API=me.dataset.api,AR=me.dataset.lang==='ar',WA=
 const wa=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
 const f=document.getElementById('cf');
 if(f)f.addEventListener('submit',ev=>{ev.preventDefault();const g=n=>f.elements[n].value.trim();
-  const u=wa(AR?`السلام عليكم معاذ، اسمي ${g('name')}.\nالموضوع: ${g('topic')}\n\n${g('message')}`:`Hello Muaz, my name is ${g('name')}.\nTopic: ${g('topic')}\n\n${g('message')}`);
+  const u=wa(AR?`السلام عليكم معاذ، اسمي ${g('name')}.\nالموضوع: ${g('topic')}\nالموعد: ${g('when')}\n\n${g('message')}`:`Hello Muaz, my name is ${g('name')}.\nTopic: ${g('topic')}\nWhen: ${g('when')}\n\n${g('message')}`);
   const h=document.getElementById('cf-h');h.textContent='';const a=document.createElement('a');a.href=u;a.textContent=AR?'افتح واتساب برسالتك':'Open WhatsApp with your message';h.append(AR?'إذا لم يفتح واتساب: ':'If WhatsApp did not open: ',a);location.href=u});
 const host=document.getElementById('chat');if(host){
 const X=AR?{open:'اسأل المساعد',short:'اسأل',title:'مساعد معاذ الذكي',sub:'يجيب عن الخدمات والأعمال',hi:'مرحبًا! أنا مساعد ذكاء اصطناعي على موقع معاذ. اسألني عن الخدمات أو الأعمال أو التوظيف.',ph:'اكتب سؤالك',send:'إرسال',wait:'لحظة…',note:'يُرسل سؤالك إلى خدمة ذكاء اصطناعي وقد تخطئ. لا تكتب بيانات هوية أو بنك.',close:'إغلاق',s:['ماذا تفعل الأتمتة لشركتي؟','ماذا استفادت الشركات؟','كيف أبدأ؟'],w:'راسل معاذ على واتساب'}
