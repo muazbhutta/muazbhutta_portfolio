@@ -122,7 +122,7 @@ export const work = [
   f: [['4','steps to finished papers'],['4','company formats'],['326','automated tests']],
   gain: ['Drivers make their own trip papers', 'AI models read the passport on the phone, the driver checks it, and the papers are ready in four steps.'],
   problem: 'Before a trip, a driver needs three papers: a transport contract, a passenger manifest and a vehicle inspection. Each company has its own format. Typing passport numbers by hand is slow, and one wrong digit is a problem at a checkpoint.',
-  built: ['AI models that read passports, visas and iqamas on the phone itself.','Each company’s papers in its exact format, tested against a real sample.','A QR code on the paper that opens the same PDF online, through a link that expires.','AES-256 encryption, one device per subscription and two-factor login for the admin.','English, Arabic and Urdu, with offline use for roads without signal.'],
+  built: ['AI models that read passports, visas and iqamas on the phone itself.','Each company’s papers in its exact format, tested against the company’s real paper.','A QR code on the paper that opens the same PDF online, through a link that expires.','AES-256 encryption, one device per subscription and two-factor login for the admin.','English, Arabic and Urdu, with offline use for roads without signal.'],
   result: 'A driver goes from passport to finished papers in four steps. Four company formats are ready, each tested against the company’s real paper.',
   stack: 'Next.js, PostgreSQL, Cloudflare R2, on-device document reading' },
 { slug: 'mw-co', name: 'M.W. & Co.', client: 'Chartered Accountants, Pakistan and the Gulf', tint: 'mw', v: 'mw', url: 'https://www.mehwaj.pk', host: 'mehwaj.pk',
@@ -198,7 +198,7 @@ export const home = {
   lead: 'I build AI automation for companies. It reads documents, answers customers and brings in clients. The apps, websites and SEO around it come from me too.',
   b1: 'Automate my business', b2: 'Hiring? See my profile', promise: 'Scope, price and delivery date in writing before work starts. One month of free support.', waProject: 'Hello Muaz, I would like to automate this in my business: ',
   stripT: 'AI automation in four steps: passport photo to trip papers', stripS: 'From Kashfi, an app I built for transport companies. The passenger shown is an example.',
-  read: [['Name','Amina Sample'],['Number','6100000001'],['Country','France']],
+  read: [['Name','Amina Laurent'],['Number','6100000001'],['Country','France']],
   steps: [['Driver takes a photo','A passport, visa or iqama.'],['AI reads it','On the phone itself, with no typing.'],['A person checks','The driver corrects anything that is wrong.'],['Three papers are ready','Contract, manifest and inspection.']],
   alt3: 'Passenger list with an edit button beside each name', alt4: 'Transport contract, passenger manifest and vehicle inspection',
   workT: 'Systems I built that are in use today',
@@ -218,7 +218,7 @@ export const home = {
   endT: 'What slows your team down?', endS: 'Tell me in a few plain sentences. English, Urdu or Arabic.', wa: 'Message me on WhatsApp', email: 'Email me', waN: 'WhatsApp number:',
   faq: homeFaq.slice(0,4),
 };
-export const steps = [['Me','Define','I learn how the work runs today, then set the data, the rules and who can see what.'],['Me, with AI agents','Build','I direct AI agents on separate parts, in small steps, and check each part.'],['A second AI','Challenge','A separate AI review looks for mistakes before I accept anything.'],['Me, with tests','Prove','Automated tests and real samples decide if it is ready. Then I launch and support it.']];
+export const steps = [['Me','Define','I learn how the work runs today, then set the data, the rules and who can see what.'],['Me, with AI agents','Build','I direct AI agents on separate parts, in small steps, and check each part.'],['A second AI','Challenge','A separate AI review looks for mistakes before I accept anything.'],['Me, with tests','Prove','Automated tests and real papers decide if it is ready. Then I launch and support it.']];
 export const jobs = [
   ['IT & Design Specialist','KBH Construction, Saudi Arabia','October 2026 to present',['Daily IT support for computers, printers, user accounts, Windows, Microsoft 365 and CCTV.','Built KBH Records, now used by the whole company team instead of paper.','Work across company sites in Jeddah, Riyadh and Dammam.']],
   ['Freelance Web & App Developer','Remote, clients in Pakistan and Saudi Arabia','December 2024 to present',['Main projects from 2026: Kashfi, M.W. & Co., UGC Malaikeeeh and Moalim Gypsum Board, from first design to launch and support.','Built the Al-Saleem Transport operations app for trips, drivers, invoices and reports.']],
@@ -235,7 +235,7 @@ export const ar = {
   lead: 'أبني للشركات أتمتة بالذكاء الاصطناعي تقرأ المستندات وتجيب العملاء وتجلب عملاء جدد، مع التطبيقات والمواقع والسيو.',
   b1: 'أتمت أعمال شركتي', b2: 'لأصحاب العمل: ملفي المهني', promise: 'النطاق والسعر وموعد التسليم كتابةً قبل البدء، مع شهر من الدعم المجاني.', waProject: 'السلام عليكم معاذ، أريد أتمتة هذا العمل في شركتي: ',
   stripT: 'الأتمتة في أربع خطوات: من صورة الجواز إلى أوراق الرحلة', stripS: 'من تطبيق كشفي الذي بنيته لشركات النقل. الراكب المعروض مثال.',
-  read: [['الاسم','Amina Sample'],['الرقم','6100000001'],['الدولة','France']],
+  read: [['الاسم','Amina Laurent'],['الرقم','6100000001'],['الدولة','France']],
   steps: [['السائق يلتقط صورة','جواز أو تأشيرة أو إقامة.'],['الذكاء الاصطناعي يقرأها','على الهاتف نفسه، دون كتابة.'],['مراجعة بشرية','السائق يصحح أي خطأ.'],['ثلاث أوراق جاهزة','العقد وكشف الركاب والفحص.']],
   alt3: 'قائمة ركاب مع زر تعديل بجانب كل اسم', alt4: 'عقد النقل وكشف الركاب وفحص المركبة',
   workT: 'أنظمة بنيتها وتُستخدم اليوم',

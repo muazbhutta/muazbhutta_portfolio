@@ -16,7 +16,7 @@ export const landing = [
   proof: ['al-saleem-transport','kashfi'],
   faq: [['Can I start with only the website?','Yes. Most companies start with the website and WhatsApp booking. The operations app and trip papers can be added later.'],
     ['Which languages should an Umrah transport website have?','Start with the countries your passengers come from. English, Arabic and Urdu are a common start. Al-Saleem Transport runs in 11 languages.'],
-    ['Can the papers use our own letterhead?','Yes. Each company’s contract, manifest and inspection form is copied exactly and tested against a real sample.'],
+    ['Can the papers use our own letterhead?','Yes. Each company’s contract, manifest and inspection form is copied exactly and tested against your real paper.'],
     ['Do you work with companies in Makkah, Madinah and Jeddah?','Yes, and in any other city. The work is done remotely, and we talk on WhatsApp.']] },
 { p: 'services/construction-expense-and-payroll-app/', ar: true, nav: 'Construction companies', card: 'Site cash, bills, salaries and attendance in one app, with ZATCA QR reading and a duplicate bill check.',
   title: 'Construction Expense, Petty Cash and Payroll App | Muaz Bhutta',
