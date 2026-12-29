@@ -1,5 +1,8 @@
 // Pictures inside each project page. p: phone screens, w: computer screens. [picture, title, one line], English then Arabic.
 export const shots={
+it:[{t:['Tools I wrote for this work','أدوات كتبتها لهذا العمل'],s:['Running a VPN and a Linux server is easier when you can see what is happening.','إدارة VPN وخادم لينكس أسهل عندما ترى ما يحدث.'],w:[
+ ['sw-it-vpn',['VPN dashboard','لوحة VPN'],['Who is connected, how much data they use and how the server is doing, live.','من المتصل، وكم يستهلك من البيانات، وحالة الخادم، مباشرة.']],
+ ['sw-it-setup',['Server setup tool','أداة تجهيز الخوادم'],['Choose one of ten services. The tool installs it and gives you the address.','اختر واحدة من عشر خدمات، فتثبّتها الأداة وتعطيك الرابط.']]]}],
 ops:[{t:['The management system','نظام الإدارة'],s:['One app for bookings, trips, drivers, money and invoices. It runs on phone and computer, and keeps working without signal.','تطبيق واحد للحجوزات والرحلات والسائقين والمال والفواتير. يعمل على الهاتف والحاسب، ويستمر دون إشارة.'],p:[
  ['sa-dash',['Today and tomorrow','اليوم وغدًا'],['Every pickup at a glance. A booking with no driver is marked, and alerts arrive 1 day and 2 hours before.','كل رحلات اليوم أمامك. الحجز بلا سائق يظهر بلون مختلف، ويصل تنبيه قبل يوم وقبل ساعتين.']],
  ['sa-book',['Bookings','الحجوزات'],['Total fare, advance received and what remains to collect.','الأجرة الكاملة والعربون المستلم والمتبقي للتحصيل.']],

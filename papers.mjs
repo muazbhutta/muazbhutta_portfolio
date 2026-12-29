@@ -10,7 +10,8 @@ export const papers=w=>{const d=w.rtl?' dir="rtl"':'',
  quest=`<div class="pa quest"${d}><b>${w.quest[0]}</b><p>${w.quest[1]}</p></div>`,
  slip=(x,l,c)=>`<p class="pa slip ${c}" lang="${l}" dir="${l==='en'?'ltr':'rtl'}">${x}</p>`;
  const srch=(a,b)=>`<div class="pa srch"${d}><b>${a}</b>${b.map(x=>`<p>${x}</p>`).join('')}</div>`;
- return {ask:srch(...w.ask),tick:`<div class="pa tkt"${d}><b>${w.tick[0]}</b><ul><li>${w.tick[1]}</li><li>${w.tick[2]}</li></ul></div>`,two:sheet+quest,pile:{sheet,bill,quest,pass},
+ const T=`<div class="pa tkt"${d}><b>${w.tick[0]}</b><ul><li>${w.tick[1]}</li><li>${w.tick[2]}</li></ul></div>`;
+ return {ask:srch(...w.ask),tick:T,it:T,two:sheet+quest,pile:{sheet,bill,quest,pass},
   als:slip('Do you have a car for 5 people from Jeddah airport?','en','s1')+slip('هل لديكم سيارة لخمسة أشخاص من مطار جدة؟','ar','s2')+slip('مکہ سے مدینہ کے لیے گاڑی چاہیے','ur','s3'),
   ops:`<div class="pa note"${d}><b>${w.log[0]}</b>${w.log.slice(1).map((x,i)=>`<p${i===1||i===3?' class="q"':''}>${x}</p>`).join('')}</div>`,
   mw:srch(...w.srch),kbh:bill+cash,
