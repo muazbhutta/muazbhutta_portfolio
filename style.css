@@ -139,3 +139,4 @@ section>.fx{margin-top:40px}
 
 main{overflow-x:clip}
 @media(max-width:1023px){.top>.lang{display:block;border:0;padding:12px 0;font-size:16px;margin-inline-end:20px}.top .logo{margin-inline-end:auto}}
+.bar img{width:50px;height:62px;flex:none;align-self:flex-end;margin-top:-16px}
