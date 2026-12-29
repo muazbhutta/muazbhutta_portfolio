@@ -73,6 +73,6 @@ document.addEventListener('click',e=>{const m=document.querySelector('.menu[open
 document.querySelectorAll('.menu a').forEach(n=>n.addEventListener('click',()=>n.closest('details').open=false));
 /* Live check of the client sites */
 const lv=document.getElementById('live');if(lv&&API)new IntersectionObserver((es,o)=>{if(!es.some(e=>e.isIntersecting))return;o.disconnect();
-  fetch('/api/live/').then(r=>r.ok?r.json():Promise.reject()).then(d=>{for(const x of d.sites){const li=lv.querySelector(`[data-h="${x.host}"]`);if(!li)continue;const o=li.querySelector('.lo');o.textContent=x.up?o.dataset.on:(AR?'لا يستجيب الآن':'Not answering');o.classList.add(x.up?'up':'down');const n=li.querySelector('.lp b');if(n&&x.pages)n.textContent=x.pages}
+  fetch('/api/live/').then(r=>r.ok?r.json():Promise.reject()).then(d=>{for(const x of d.sites){const li=lv.querySelector(`[data-h="${x.host}"]`);if(!li)continue;const o=li.querySelector('.lo');o.textContent=x.up?o.dataset.on:(AR?'لا يستجيب الآن':'Not answering');o.classList.add(x.up?'up':'down');}
     const m=Math.max(0,Math.round((Date.now()-new Date(d.at))/60000));document.getElementById('lw').textContent=AR?(m?`فُحصت قبل ${m} دقيقة.`:'فُحصت الآن.'):(m?`Checked ${m} minute${m>1?'s':''} ago.`:'Checked just now.')}).catch(()=>{})},{rootMargin:'300px'}).observe(lv);
 }

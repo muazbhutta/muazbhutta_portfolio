@@ -58,7 +58,7 @@ export const landing = [
   ask: 'Hello Muaz, I run an accounting firm. I need a website: ',
   sec: [
     ['A page for each service people search','“Accounting services” is one line on most websites. People search for the exact thing: company registration, sales tax return, external audit, VAT, bookkeeping. Each one deserves its own page.',['Clear scope, documents needed and next step','Questions clients ask before they call','City pages where you really serve that city']],
-    ['Written for two kinds of client','M.W. & Co. serves businesses in Pakistan and firms in the Gulf that need qualified people on secondment. Each group gets its own path through the site, in English and Arabic.',['34 pages in English and a matching 34 in Arabic','All 68 pages checked in a final audit']],
+    ['Written for two kinds of client','M.W. & Co. serves businesses in Pakistan and firms in the Gulf that need qualified people on secondment. Each group gets its own path through the site, in English and Arabic.',['Every page in both English and Arabic','Every page checked in a final audit']],
     ['Ready for Google and AI assistants','Services, people and questions are described in structured data. An llms.txt summary helps assistants such as ChatGPT and Gemini describe the firm correctly.']],
   proof: ['mw-co'], rec: 'q2',
   faq: [['Can you write the text for our services?','Yes. You explain the service in your own words, I write the page, and you approve every line before it goes live.'],
@@ -200,7 +200,7 @@ export const landing = [
     ['ماذا يشمل تصميم الموقع؟','موقع كامل جاهز للعمل، وليس تصميمًا فقط.',['صفحات عربية مصممة من اليمين إلى اليسار، ونسخة إنجليزية','صفحة مستقلة لكل خدمة، ليجدك من يبحث عنها تحديدًا','تصميم مناسب للجوال أولًا','أزرار واتساب ونموذج طلب يصل بتفاصيله','ربط الدومين والاستضافة وبريد الشركة']],
     ['مهيأ لمحركات البحث من اليوم الأول','كثير من المواقع جميلة ولا يجدها أحد. لذلك أجهّز العناوين والأوصاف وخريطة الموقع والبيانات المنظمة، وأضيف الموقع إلى Google Search Console.',['مواقع عملائي الأربعة تحصل على 100 من 100 في فحص السيو','هذا الفحص يقيس جودة البناء، وليس الترتيب في النتائج']],
     ['موقعك ملك لك','فقدت مؤسسة معلم جبس بورد في مكة الدخول إلى موقعها القديم، فأعدت بناءه من الصفر. لذلك يكون الدومين والاستضافة والمحتوى باسمك منذ البداية.'],
-    ['لأي نشاط تناسب؟','بنيت مواقع لأنشطة مختلفة، ولكل منها هدف واضح.',['شركة نقل معتمرين: 154 صفحة بـ11 لغة وحجز عبر واتساب','مكتب محاسبين قانونيين: 68 صفحة بالعربية والإنجليزية، بصفحة لكل خدمة ومدينة','مؤسسة ديكور في مكة: موقع عربي أولًا بأزرار اتصال وواتساب','صانعة محتوى: معرض أعمال تتصفحه العلامات التجارية']],
+    ['لأي نشاط تناسب؟','بنيت مواقع لأنشطة مختلفة، ولكل منها هدف واضح.',['شركة نقل معتمرين: 154 صفحة بـ11 لغة وحجز عبر واتساب','مكتب محاسبين قانونيين: موقع بالعربية والإنجليزية بصفحة لكل خدمة ومدينة','مؤسسة ديكور في مكة: موقع عربي أولًا بأزرار اتصال وواتساب','صانعة محتوى: معرض أعمال تتصفحه العلامات التجارية']],
     ['كم يستغرق العمل؟','يعتمد على عدد الصفحات واللغات وجاهزية المحتوى. يُكتب موعد التسليم في الاتفاق قبل البدء، وترى الموقع وهو يتقدم على أجزاء صغيرة.']],
   proof: ['al-saleem-transport','moalim-gypsum-board'],
   faq: [['كم سعر تصميم موقع إلكتروني؟','يعتمد على عدد الصفحات واللغات والمزايا. أخبرني بما تحتاجه على واتساب، ويصلك السعر ونطاق العمل كتابةً قبل البدء.'],
@@ -385,7 +385,7 @@ export const landing = [
   ask: 'السلام عليكم معاذ، لدي مكتب محاسبة وأحتاج موقعًا: ',
   sec: [
     ['صفحة لكل خدمة يبحث عنها الناس','تكتفي معظم المواقع بسطر واحد عن «خدمات محاسبية». أما العميل فيبحث عن شيء محدد: مسك الدفاتر، أو مراجعة القوائم المالية، أو إقرار ضريبة القيمة المضافة.',['نطاق الخدمة والمستندات المطلوبة والخطوة التالية','الأسئلة التي يطرحها العميل قبل أن يتصل','صفحات للمدن التي تخدمها فعلًا']],
-    ['مكتوب لكل فئة من عملائك','يخدم M.W. & Co. شركات في باكستان ومكاتب في الخليج تحتاج إلى كفاءات مؤهلة بنظام الإعارة. ولكل فئة مسارها في الموقع بالعربية والإنجليزية.',['34 صفحة بالإنجليزية و34 صفحة مقابلة بالعربية','فحص نهائي للصفحات كلها']],
+    ['مكتوب لكل فئة من عملائك','يخدم M.W. & Co. شركات في باكستان ومكاتب في الخليج تحتاج إلى كفاءات مؤهلة بنظام الإعارة. ولكل فئة مسارها في الموقع بالعربية والإنجليزية.',['كل صفحة بالعربية والإنجليزية','فحص نهائي للصفحات كلها']],
     ['جاهز لجوجل والمساعدات الذكية','تُكتب الخدمات والأشخاص والأسئلة كبيانات منظمة، ويساعد ملخص llms.txt شات جي بي تي وجيميناي على وصف المكتب بشكل صحيح.']],
   proof: ['mw-co'], rec: 'q2',
   faq: [['هل تكتب نصوص الخدمات؟','نعم. تشرح لي الخدمة بكلماتك، فأكتب الصفحة، وتوافق أنت على كل سطر قبل النشر.'],

@@ -3,12 +3,11 @@ export const SITES = [
   ['alsaleemtransport.com', 'https://www.alsaleemtransport.com/en'], ['mehwaj.pk', 'https://www.mehwaj.pk/'],
   ['moalimgypsumboardmakkah.com', 'https://www.moalimgypsumboardmakkah.com/'], ['ugcmalaikeeeh.com', 'https://www.ugcmalaikeeeh.com/'],
   ['kashfiapp.com', 'https://www.kashfiapp.com/']];
-const get = async (u) => { const t = Date.now(), r = await fetch(u, { signal: AbortSignal.timeout(7000), headers: { 'user-agent': 'site-status-check' } }); const b = await r.text(); return { ok: r.ok, ms: Date.now() - t, b }; };
+const get = async (u) => { const t = Date.now(), r = await fetch(u, { signal: AbortSignal.timeout(7000), headers: { 'user-agent': 'site-status-check' } }); await r.text(); return { ok: r.ok, ms: Date.now() - t }; };
 export async function look() {
   return Promise.all(SITES.map(async ([host, url]) => {
-    const [p, s] = await Promise.allSettled([get(url), get(new URL('/sitemap.xml', url))]);
-    const map = s.status === 'fulfilled' && s.value.ok ? s.value.b : '';
-    return { host, up: p.status === 'fulfilled' && p.value.ok, ms: p.status === 'fulfilled' ? p.value.ms : null, pages: (map.match(/<loc>/g) || []).length || null };
+    const [p] = await Promise.allSettled([get(url)]);
+    return { host, up: p.status === 'fulfilled' && p.value.ok, ms: p.status === 'fulfilled' ? p.value.ms : null };
   }));
 }
 export default async function handler(q, r) {
