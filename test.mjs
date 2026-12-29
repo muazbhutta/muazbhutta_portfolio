@@ -12,7 +12,7 @@ for(const f of files){const h=H[f],g=r=>h.match(r)?.[1];const t=g(/<title>([^<]+
  ok(!/undefined|\[object/i.test(h),f+' unwanted word');
  for(const [,u] of h.matchAll(/(?:href|src)="([^"]+)"/g)){if(/^(https?:|mailto:|tel:|data:)/.test(u))continue;const [p0,a]=u.split('#'),p=p0.split('?')[0];let q=p===''?f:p.startsWith('/')?'dist'+p:path.join(path.dirname(f),p);if(fs.existsSync(q)&&fs.statSync(q).isDirectory())q=path.join(q,'index.html');ok(fs.existsSync(q),f+' broken link '+u);if(a&&ids[q])ok(ids[q].has(a),f+' missing anchor '+u)}
  const og=g(/og:image" content="[^"]*(\/og\/[^"]+)/);if(!f.endsWith('404.html'))ok(fs.existsSync('dist'+og.split('?')[0]),f+' share image '+og)}
-const sm=fs.readFileSync('dist/sitemap.xml','utf8');ok((sm.match(/<loc>/g)||[]).length===files.length-1,'sitemap count');
+const sm=fs.readFileSync('dist/sitemap.xml','utf8');ok((sm.match(/<loc>/g)||[]).length===files.filter(f=>!/name="robots" content="noindex"/.test(H[f])).length,'sitemap count');
 // assistant
 let mode='ok',seen=[];const fake=http.createServer(async(q,r)=>{let b='';for await(const c of q)b+=c;seen.push({u:q.url,k:q.headers['x-goog-api-key'],b:JSON.parse(b)});const first=q.url.includes('3.5-flash-lite');if(mode==='down'||(mode==='retired'&&first)){r.statusCode=404;return r.end('{}')}r.end(JSON.stringify({candidates:[{content:{parts:mode==='empty'?[]:[{text:'thinking',thought:true},{text:'**Hello** from '+(first?'A':'B')}]}}]}))}).listen(0);
 await new Promise(r=>fake.once('listening',r));process.env.GEMINI_BASE='http://127.0.0.1:'+fake.address().port;delete process.env.GEMINI_API_KEY;console.error=()=>{};

@@ -83,3 +83,6 @@ d.addEventListener('click',e=>{if(e.target===d)d.close()});d.addEventListener('k
 let x0=null;im.addEventListener('touchstart',e=>{x0=e.touches.length===1?e.touches[0].clientX:null},{passive:true});im.addEventListener('touchend',e=>{if(x0===null)return;const m=e.changedTouches[0].clientX-x0;if(Math.abs(m)>50)go(at+((m<0)!==AR?1:-1))});
 zo.forEach(a=>a.addEventListener('click',e=>{e.preventDefault();list=[...a.closest('ul').querySelectorAll('.zo')];go(list.indexOf(a));d.showModal()}))}
 }
+
+// CV page: say that the download has started
+document.querySelectorAll('.dl').forEach(b=>b.addEventListener('click',()=>{const s=b.querySelector('span'),t=s.textContent;s.textContent=b.dataset.ok;setTimeout(()=>s.textContent=t,3500)}));

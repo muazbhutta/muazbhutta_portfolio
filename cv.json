@@ -1,0 +1,189 @@
+{
+ "IT-Specialist": {
+  "role": "IT Specialist and AI Automation",
+  "sum": "IT specialist with a BS in Computer Science. I keep computers, networks and Microsoft 365 running, and I build AI automation that does a team’s repeated work.",
+  "jobs": [
+   [
+    "IT & Design Specialist",
+    "Oct 2026 - Present",
+    "KBH Construction, Jeddah",
+    [
+     "Daily IT support: computers, Windows, Microsoft 365, printers, user accounts and CCTV.",
+     "Built KBH Records, the app the whole team now uses instead of paper for cash, bills and salaries.",
+     "Work across company sites in Jeddah, Riyadh and Dammam."
+    ]
+   ],
+   [
+    "Freelance Web & App Developer",
+    "Dec 2024 - Present",
+    "Remote",
+    [
+     "Al-Saleem Management System: one app for bookings, trips, driver payments and invoices.",
+     "M.W. & Co., Chartered Accountants: website and ongoing technical support.",
+     "Kashfi: an AI app that reads passports and prepares transport papers.",
+     "VPN tools: a live OpenVPN dashboard and a WireGuard user creator, public on GitHub."
+    ]
+   ],
+   [
+    "IT & Client Operations",
+    "Sep 2024 - Sep 2025",
+    "Al-Saleem Transport, freelance",
+    [
+     "Managed the domain, DNS, hosting, business email (MX, SPF, DKIM) and client bookings.",
+     "Built the company website in 11 languages. It brought enquiries from Google and ChatGPT."
+    ]
+   ],
+   [
+    "Frontend Developer Intern (ReactJS)",
+    "Aug 2023 - Nov 2023",
+    "ZeezSoft, remote",
+    []
+   ]
+  ],
+  "skills": [
+   [
+    "IT support",
+    "help desk, troubleshooting, Windows, Microsoft 365, hardware, printers, CCTV"
+   ],
+   [
+    "Networks",
+    "TCP/IP, VLAN, OSPF, NAT, ACL, DNS, WireGuard, OpenVPN"
+   ],
+   [
+    "Systems",
+    "Linux, Docker, Nginx, Cloudflare"
+   ],
+   [
+    "AI and development",
+    "AI automation, chatbots, Next.js, React Native, Python, PostgreSQL"
+   ]
+  ],
+  "edu": [
+   [
+    "BS Computer Science",
+    "2020 - 2024",
+    "MNS University of Agriculture, Multan. Attested by HEC, MOFA and the Saudi Embassy."
+   ]
+  ],
+  "courses": "Cisco Networking Academy CCNA courses (ITN, SRWE, ENSA), Introduction to Cybersecurity, Azure Fundamentals AZ-900 (Udemy)",
+  "langs": "English (professional), Urdu (native), Arabic (basic)",
+  "status": "Jeddah, ready to relocate  |  Transferable iqama  |  15 days’ notice  |  Pakistani",
+  "l1": [
+   [
+    "Call +966 50 068 9196",
+    "tel:+966500689196"
+   ],
+   [
+    "WhatsApp +966 57 467 1764",
+    "https://wa.me/966574671764"
+   ],
+   [
+    "muazbhutta599@gmail.com",
+    "mailto:muazbhutta599@gmail.com"
+   ]
+  ],
+  "l2": [
+   [
+    "muazbhutta.com",
+    "https://www.muazbhutta.com"
+   ],
+   [
+    "linkedin.com/in/muhammad-muaz-bhutta-5b6006201",
+    "https://www.linkedin.com/in/muhammad-muaz-bhutta-5b6006201"
+   ]
+  ]
+ },
+ "Web-AI-Developer": {
+  "role": "AI Automation and Full Stack Developer",
+  "sum": "Developer with a BS in Computer Science. I build AI automation, web and mobile apps, and websites with strong SEO.",
+  "jobs": [
+   [
+    "IT & Design Specialist",
+    "Oct 2026 - Present",
+    "KBH Construction, Jeddah",
+    [
+     "Built KBH Records, the app the whole team now uses instead of paper for cash, bills and salaries.",
+     "It reads the QR code on each bill and warns when the same bill comes twice."
+    ]
+   ],
+   [
+    "Freelance Web & App Developer",
+    "Dec 2024 - Present",
+    "Remote",
+    [
+     "Al-Saleem Management System: app for bookings, trips, drivers and invoices. 187 automated tests.",
+     "M.W. & Co. and Moalim Gypsum Board: websites in English and Arabic.",
+     "UGC Malaikeeeh: video portfolio website and private studio app.",
+     "Kashfi: an AI app that reads passports and prepares transport papers. 326 automated tests."
+    ]
+   ],
+   [
+    "IT & Client Operations",
+    "Sep 2024 - Sep 2025",
+    "Al-Saleem Transport, freelance",
+    [
+     "Built the company website in 11 languages. It brought enquiries from Google and ChatGPT.",
+     "Added an AI assistant that answers customers in their own language."
+    ]
+   ],
+   [
+    "Frontend Developer Intern (ReactJS)",
+    "Aug 2023 - Nov 2023",
+    "ZeezSoft, remote",
+    []
+   ]
+  ],
+  "skills": [
+   [
+    "AI",
+    "AI automation, AI agents, chatbots, document reading (OCR)"
+   ],
+   [
+    "Development",
+    "Next.js, React, React Native, TypeScript, Node.js, Python, REST APIs, PostgreSQL"
+   ],
+   [
+    "SEO",
+    "technical SEO, multilingual websites, AI search"
+   ],
+   [
+    "Systems",
+    "Linux, Docker, Cloudflare, Git"
+   ]
+  ],
+  "edu": [
+   [
+    "BS Computer Science",
+    "2020 - 2024",
+    "MNS University of Agriculture, Multan. Attested by HEC, MOFA and the Saudi Embassy."
+   ]
+  ],
+  "courses": "Cisco Networking Academy CCNA courses (ITN, SRWE, ENSA), Introduction to Cybersecurity, Azure Fundamentals AZ-900 (Udemy)",
+  "langs": "English (professional), Urdu (native), Arabic (basic)",
+  "status": "Jeddah, ready to relocate  |  Transferable iqama  |  15 days’ notice  |  Pakistani",
+  "l1": [
+   [
+    "Call +966 50 068 9196",
+    "tel:+966500689196"
+   ],
+   [
+    "WhatsApp +966 57 467 1764",
+    "https://wa.me/966574671764"
+   ],
+   [
+    "muazbhutta599@gmail.com",
+    "mailto:muazbhutta599@gmail.com"
+   ]
+  ],
+  "l2": [
+   [
+    "muazbhutta.com",
+    "https://www.muazbhutta.com"
+   ],
+   [
+    "linkedin.com/in/muhammad-muaz-bhutta-5b6006201",
+    "https://www.linkedin.com/in/muhammad-muaz-bhutta-5b6006201"
+   ]
+  ]
+ }
+}
