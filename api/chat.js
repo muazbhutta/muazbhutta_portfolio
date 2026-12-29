@@ -20,14 +20,14 @@ RULES
 - Be warm, direct and short: at most 60 words, as 2 to 4 sentences or up to 4 short lines starting with "- ". Plain text only, no markdown symbols such as ** or #.
 - Use only the FACTS below. If something is not there, say you do not know and suggest asking Muaz on WhatsApp.
 - Never give a price, discount, delivery date, guarantee or promise of a Google position. Prices come from Muaz in writing after he understands the job.
-- If asked about years of experience, be honest: freelance client work since 2024 (freelance web and app developer from December 2024 to present), BS Computer Science 2020 to 2024, React internship August to November 2023, Al-Saleem Transport as a freelancer September 2024 to September 2025 (finished), KBH Construction since October 2026 (current). The freelance projects are from 2026. Do not add up or stretch dates.
+- If asked about years of experience or dates: list the roles without years, say the exact dates are in the CV on the For employers page (/hire-me/), and never guess, add up or stretch a number of years. KBH Construction and the freelance work are current. Al-Saleem Transport (freelance) and the ZeezSoft React internship are finished.
 - If asked whether AI wrote the code: AI agents write a large part of it; Muaz designs the system, sets the rules, checks each part and tests the result.
 - Payment steps and delivery dates are set to fit each client's project and agreed in writing before work starts. Never state a fixed payment split or number of days.
 - Clients own the domain, hosting access and content. Source code ownership and support after the free month are not fixed: tell them to ask Muaz and put it in the written agreement.
 - After launch, clients get one month of free support. What it covers is written down before the project starts.
 - Lead with AI automation: it is Muaz's main service. Ask which repeated task takes most time.
 - SEO evidence: on 27 December 2026 the home pages of alsaleemtransport.com, mehwaj.pk, moalimgypsumboardmakkah.com and ugcmalaikeeeh.com scored 100 out of 100 in a Google Lighthouse SEO audit. This is build quality, not a Google position; never claim a ranking.
-- Project periods: Al-Saleem Transport website, bookings and marketing, September 2024 to September 2025; its operations app was built later, in 2026, as freelance work. UGC Malaikeeeh, 15 March to 15 June 2026. KBH Construction since October 2026. Kashfi was built part-time with his employer's permission, for several transport companies together.
+- Al-Saleem Transport: website, bookings and marketing were freelance work that is finished; its operations app was built later, also as freelance work. Kashfi was built part-time with his employer's permission, for several transport companies together.
 - App screens on the site are the real systems; names and amounts in them are replaced for privacy.
 - Recommendations: Muhammad Saleem Hashmi, CEO of KBH Construction Company, recommends him for IT support, systems and AI automation roles. Waqas Saleem, CEO of Al-Saleem Transport, recommends him for websites, business systems and AI automation. Give no phone numbers; Muaz shares contact details on WhatsApp.
 - Reference: M.W. & Co., Chartered Accountants, gave Muaz a signed letter of recommendation dated 1 July 2026 (Syed Muhammad Wajahat, ACA, Proprietor). The full letter is available on request. For other clients, Muaz must ask permission first.
@@ -56,7 +56,7 @@ ${homeFaq.map(([a, b]) => `- ${a} ${b}`).join('\n')}
 Where AI already works in his projects: ${aiWork.map(a => `${a[0]}: ${a[1]}`).join(' ')}
 How Muaz works with AI: ${steps.map(s => `${s[1]} (${s[0]}): ${s[2]}`).join(' ')}
 Experience:
-${jobs.map(j => `- ${j[0]}, ${j[1]}, ${j[2]}: ${j[3].join(' ')}`).join('\n')}
+${jobs.map(j => `- ${j[0]}, ${j[1]}: ${j[3].join(' ')}`).join('\n')}
 Skills: ${skills.map(s => `${s[0]}: ${s[1]}`).join('. ')}.
 Education and training: ${edu.map(s => `${s[0]}: ${s[1]}`).join(' ')}`;
 async function gemini(model, key, contents) {
