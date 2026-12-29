@@ -86,7 +86,7 @@ zo.forEach(a=>a.addEventListener('click',e=>{e.preventDefault();list=[...a.close
 
 // CV page. An iPhone often ignores a plain download link, so there the file goes to the share sheet, which has "Save to Files".
 document.querySelectorAll('.dl').forEach(b=>{
-const s=b.querySelector('span'),t=s.textContent,note=document.querySelector('.cvi'),said=()=>{s.textContent=b.dataset.ok;setTimeout(()=>s.textContent=t,3500)};let file;
+const s=b.querySelector('span'),t=s.textContent,said=()=>{s.textContent=b.dataset.ok;setTimeout(()=>s.textContent=t,3500)};let file;
 const ios=/iP(hone|ad|od)/.test(navigator.userAgent)||(/Mac/.test(navigator.userAgent)&&navigator.maxTouchPoints>1);
-if(ios&&navigator.canShare)fetch(b.href).then(r=>r.ok?r.blob():Promise.reject()).then(x=>{const f=new File([x],b.getAttribute('download'),{type:'application/pdf'});if(navigator.canShare({files:[f]})){file=f;note.textContent=note.dataset.ios}}).catch(()=>{});
+if(ios&&navigator.canShare)fetch(b.href).then(r=>r.ok?r.blob():Promise.reject()).then(x=>{const f=new File([x],b.getAttribute('download'),{type:'application/pdf'});if(navigator.canShare({files:[f]}))file=f}).catch(()=>{});
 b.addEventListener('click',ev=>{if(!file)return said();ev.preventDefault();navigator.share({files:[file]}).catch(x=>{if(x.name!=='AbortError')location.href=b.href})})});
