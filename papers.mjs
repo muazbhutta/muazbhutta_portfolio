@@ -12,6 +12,7 @@ export const papers=w=>{const d=w.rtl?' dir="rtl"':'',
  const srch=(a,b)=>`<div class="pa srch"${d}><b>${a}</b>${b.map(x=>`<p>${x}</p>`).join('')}</div>`;
  return {ask:srch(...w.ask),tick:`<div class="pa tkt"${d}><b>${w.tick[0]}</b><ul><li>${w.tick[1]}</li><li>${w.tick[2]}</li></ul></div>`,two:sheet+quest,pile:{sheet,bill,quest,pass},
   als:slip('Do you have a car for 5 people from Jeddah airport?','en','s1')+slip('هل لديكم سيارة لخمسة أشخاص من مطار جدة؟','ar','s2')+slip('مکہ سے مدینہ کے لیے گاڑی چاہیے','ur','s3'),
+  ops:`<div class="pa note"${d}><b>${w.log[0]}</b>${w.log.slice(1).map((x,i)=>`<p${i===1||i===3?' class="q"':''}>${x}</p>`).join('')}</div>`,
   mw:srch(...w.srch),kbh:bill+cash,
   mo:`<div class="pa pola p1">${pic('ph-mo1',372,280)}</div><div class="pa pola p3">${pic('ph-mo3',270,330)}</div><div class="pa pola p2">${pic('ph-mo2',340,300)}</div>`,
   ugc:`<div class="clips" dir="ltr">${(w.rtl?['حذاء','شامبو','سيروم']:['Shoes','Shampoo','Serum']).map((x,i)=>`<div class="pa clip c${i}">${pic('ph-u'+(i+1),270,430)}<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="rgb(16 21 28/.55)"/><path d="M9.500 7.500v9l7-4.500z" fill="#fff"/></svg><span>${x}</span></div>`).join('')}</div>`,kas:pass}};

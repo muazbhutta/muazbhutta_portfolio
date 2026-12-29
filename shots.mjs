@@ -1,6 +1,6 @@
 // Pictures inside each project page. p: phone screens, w: computer screens. [picture, title, one line], English then Arabic.
 export const shots={
-als:[{t:['The management system','نظام الإدارة'],s:['One app for bookings, trips, drivers, money and invoices. It runs on phone and computer, and keeps working without signal.','تطبيق واحد للحجوزات والرحلات والسائقين والمال والفواتير. يعمل على الهاتف والحاسب، ويستمر دون إشارة.'],p:[
+ops:[{t:['The management system','نظام الإدارة'],s:['One app for bookings, trips, drivers, money and invoices. It runs on phone and computer, and keeps working without signal.','تطبيق واحد للحجوزات والرحلات والسائقين والمال والفواتير. يعمل على الهاتف والحاسب، ويستمر دون إشارة.'],p:[
  ['sa-dash',['Today and tomorrow','اليوم وغدًا'],['Every pickup at a glance. A booking with no driver is marked, and alerts arrive 1 day and 2 hours before.','كل رحلات اليوم أمامك. الحجز بلا سائق يظهر بلون مختلف، ويصل تنبيه قبل يوم وقبل ساعتين.']],
  ['sa-book',['Bookings','الحجوزات'],['Total fare, advance received and what remains to collect.','الأجرة الكاملة والعربون المستلم والمتبقي للتحصيل.']],
  ['sa-new',['New booking','حجز جديد'],['Type the fare and the advance. The remaining amount is worked out for you.','اكتب الأجرة والعربون، ويُحسب المتبقي تلقائيًا.']],
@@ -8,8 +8,8 @@ als:[{t:['The management system','نظام الإدارة'],s:['One app for book
  ['sa-collect',['Money with drivers','المال لدى السائقين'],['What each driver still has to hand over, trip by trip.','ما على كل سائق تسليمه، رحلة برحلة.']],
  ['sa-inv',['Invoices','الفواتير'],['Paid, partly paid and balance due.','مدفوعة أو مدفوعة جزئيًا والرصيد المتبقي.']],
  ['sa-pdf',['Invoice as PDF','الفاتورة بصيغة PDF'],['Payments in SAR, USD or PKR, with the balance due.','دفعات بالريال أو الدولار أو الروبية، مع الرصيد المتبقي.']],
- ['sa-report',['Monthly report','التقرير الشهري'],['Revenue, profit and passengers, ready to download.','الإيرادات والأرباح والركاب، جاهز للتنزيل.']]]},
- {t:['The website','الموقع'],s:['What the traveller sees, in 11 languages.','ما يراه المسافر، بـ11 لغة.'],w:[
+ ['sa-report',['Monthly report','التقرير الشهري'],['Revenue, profit and passengers, ready to download.','الإيرادات والأرباح والركاب، جاهز للتنزيل.']]]}],
+als:[{t:['The website','الموقع'],s:['What the traveller sees, in 11 languages.','ما يراه المسافر، بـ11 لغة.'],w:[
  ['sw-als-ur',['In Urdu','بالأردية'],['Right to left, with the same booking button.','من اليمين إلى اليسار، وبزر الحجز نفسه.']],
  ['sw-als-ziyarat',['Ziyarat guide','دليل الزيارات'],['57 places, ready to download as a PDF.','57 مكانًا، وجاهز للتنزيل بصيغة PDF.']],
  ['sw-als-airport',['A page for each service','صفحة لكل خدمة'],['Airport transfer, with the cars and what is included.','التوصيل من المطار، مع السيارات وما تشمله الخدمة.']]]}],
