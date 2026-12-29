@@ -3,7 +3,7 @@
 @font-face{font-family:P;src:url(fonts/plex600.woff2) format("woff2");font-weight:600 700;font-display:swap}
 @font-face{font-family:PA;src:url(fonts/plexar400.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:PA;src:url(fonts/plexar600.woff2) format("woff2");font-weight:500 700;font-display:swap}
-:root{color-scheme:light;--bg:#f4f6f5;--sf:#fff;--ink:#10151c;--soft:#55606b;--line:#d5dbd8;--ac:#0b6b4f;--ac2:#08523d;--tint:#e3eee9;--dark:#0e1f1a;--g:max(24px,env(safe-area-inset-left,0px),calc((100vw - 1200px)/2));--gap:100px}
+:root{color-scheme:light;--bg:#f4f6f5;--sf:#fff;--ink:#10151c;--soft:#55606b;--line:#d5dbd8;--ac:#0b6b4f;--ac2:#08523d;--tint:#e3eee9;--dark:#12382d;--g:max(24px,env(safe-area-inset-left,0px),calc((100vw - 1200px)/2));--gap:100px}
 *,*::before,*::after{box-sizing:border-box}*{min-width:0}
 html{background:var(--bg);scroll-padding-top:80px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:18px/29px P,PA,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}

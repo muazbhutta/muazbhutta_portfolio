@@ -8,12 +8,12 @@ document.documentElement.classList.add('js');
 const cross=i=>{const p=papers[i],li=rows[i],card=p.firstElementChild;if(p.busy)return Promise.resolve();p.busy=1;p.classList.remove('ok');li.classList.add('wait');
   const a=card.getBoundingClientRect(),b=li.querySelector('svg').getBoundingClientRect(),f=flow.getBoundingClientRect(),c=p.cloneNode(true);
   for(const k of ['role','tabindex','aria-label','style'])c.removeAttribute(k);c.setAttribute('aria-hidden','true');c.className='fly';c.style.cssText=`left:${a.left-f.left}px;top:${a.top-f.top}px;width:${a.width}px;height:${a.height}px`;flow.append(c);
-  const dx=b.left+b.width/2-a.left-a.width/2,dy=b.top+b.height/2-a.top-a.height/2;
-  return c.animate([{transform:'none',opacity:1},{transform:`translate(${dx*.45}px,${dy*.3-26}px) rotate(${AR?-5:5}deg) scale(.86)`,opacity:1,offset:.5},{transform:`translate(${dx}px,${dy}px) scale(.1)`,opacity:.15}],{duration:760,easing:'cubic-bezier(.45,.05,.3,1)'}).finished.catch(()=>{}).then(()=>{c.remove();li.classList.remove('wait');p.classList.add('ok');p.busy=0})};
+  const k=pile.getBoundingClientRect().width/pile.offsetWidth||1,dx=b.left+b.width/2-a.left-a.width/2,dy=b.top+b.height/2-a.top-a.height/2;
+  return c.animate([{transform:`scale(${k})`,opacity:1},{transform:`translate(${dx*.45}px,${dy*.3-26}px) rotate(${AR?-5:5}deg) scale(.86)`,opacity:1,offset:.5},{transform:`translate(${dx}px,${dy}px) scale(.1)`,opacity:.15}],{duration:760,easing:'cubic-bezier(.45,.05,.3,1)'}).finished.catch(()=>{}).then(()=>{c.remove();li.classList.remove('wait');p.classList.add('ok');p.busy=0})};
 if(calm)papers.forEach(p=>p.classList.add('ok'));
 else{rows.forEach(r=>r.classList.add('wait'));head.classList.add('wait');
   const io=new IntersectionObserver(es=>{if(!es.some(e=>e.isIntersecting))return;io.disconnect();
-    Promise.all(papers.map((_,i)=>new Promise(r=>setTimeout(()=>cross(i).then(r),450+i*480)))).then(()=>head.classList.remove('wait'))},{threshold:.3});io.observe(pile);
+    Promise.all(papers.map((_,i)=>new Promise(r=>setTimeout(()=>cross(i).then(r),450+i*480)))).then(()=>head.classList.remove('wait'))},{threshold:.45});io.observe($('#done'));
   setTimeout(()=>head.classList.remove('wait'),5000)}
 let z=9;const go=i=>{papers[i].style.zIndex=++z;if(calm)return;cross(i)};
 papers.forEach((p,i)=>{let s=null,moved=0;

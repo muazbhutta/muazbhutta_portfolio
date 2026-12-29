@@ -8,8 +8,9 @@ export const papers=w=>{const d=w.rtl?' dir="rtl"':'',
  sheet=`<div class="pa sheet"${d}><b>${w.sheet[0]}</b><table><tr><th></th>${w.sheet[1].map(x=>`<th>${x}</th>`).join('')}</tr>${w.sheet[2].map((n,i)=>`<tr><td>${n}</td>${[...['✓✓✓–✓','✓✓✓✓✓','–✓✓✓✓','✓✓–✓✓'][i]].map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</table></div>`,
  quest=`<div class="pa quest"${d}><b>${w.quest[0]}</b><p>${w.quest[1]}</p></div>`,
  slip=(x,l,c)=>`<p class="pa slip ${c}" lang="${l}" dir="${l==='en'?'ltr':'rtl'}">${x}</p>`;
- return {pile:{sheet,bill,quest,pass},
+ const srch=(a,b)=>`<div class="pa srch"${d}><b>${a}</b>${b.map(x=>`<p>${x}</p>`).join('')}</div>`;
+ return {ask:srch(...w.ask),tick:`<div class="pa tkt"${d}><b>${w.tick[0]}</b><ul><li>${w.tick[1]}</li><li>${w.tick[2]}</li></ul></div>`,two:sheet+quest,pile:{sheet,bill,quest,pass},
   als:slip('Do you have a car for 5 people from Jeddah airport?','en','s1')+slip('هل لديكم سيارة لخمسة أشخاص من مطار جدة؟','ar','s2')+slip('مکہ سے مدینہ کے لیے گاڑی چاہیے','ur','s3'),
-  mw:`<div class="pa srch"${d}><b>${w.srch[0]}</b>${w.srch[1].map(x=>`<p>${x}</p>`).join('')}</div>`,kbh:bill+cash,
+  mw:srch(...w.srch),kbh:bill+cash,
   mo:`<div class="pa pola p1">${room(['#efe3c8','#fbf5e6','#c99a3a','#dcc79c'])}</div><div class="pa pola p2">${room(['#d9dfe0','#f6f8f8','#8c9a9c','#bcc7c9'])}</div>`,
   ugc:`<div class="clips" dir="ltr">${['serum','unbox','hair'].map((x,i)=>`<div class="pa clip c${i}"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#fff"/></svg><span>${x}.mp4</span></div>`).join('')}</div>`,kas:pass}};
