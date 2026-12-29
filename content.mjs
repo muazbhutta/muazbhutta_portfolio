@@ -76,20 +76,15 @@ export const services = [
     ['Do we need to change the systems we use?','Often no. We start with one repeated task, automate it, and connect it to what you already have.'],
     ['Which languages can an assistant use?','It can reply in the language your customer writes in, including Arabic, English and Urdu.']] },
 { slug: 'it-support-and-networking', nav: 'IT and networks', art: 'net', tint: 'oss',
-  title: 'IT Support in Saudi Arabia: Microsoft 365, VPN, Email | Muaz Bhutta',
-  desc: 'Remote IT support for Microsoft 365, networks, VPN, Linux servers, domains and business email, from a computer science graduate with CCNA training.',
+  title: 'IT Support Services in Saudi Arabia: Full List | Muaz Bhutta',
+  desc: 'Help desk, computers, printers, Microsoft 365, email, networks, VPN, CCTV, servers, backup and security. Every IT service Muaz Bhutta provides, in one list.',
   h1: 'IT support that simply works when the day starts',
   card: 'Computers, Microsoft 365, CCTV, networks, VPN, servers, domains and business email.',
-  lead: 'When a printer stops or email goes down, the whole office waits. I set systems up properly, keep them secure and fix what breaks. I do this every day at KBH Construction.',
-  getT: 'What I look after',
-  get: [['Computers and users','Windows, user accounts, software and everyday troubleshooting.'],
-    ['Microsoft 365 and email','Accounts, mailboxes and the DNS records (MX, SPF, DKIM) that help email arrive.'],
-    ['Networks','Routing, switching, VLANs and access rules, based on Cisco CCNA training and lab work.'],
-    ['VPN and remote access','WireGuard and OpenVPN, with monitoring and automatic clean-up of old users.'],
-    ['Servers and hosting','Ubuntu, Docker, Nginx or Caddy, HTTPS and domain setup.'],
-    ['Domains and DNS','Domains connected, records checked, and old setups moved with a plan for email.']],
+  lead: 'When a printer stops or email goes down, the whole office waits. I look after the computers, email, network, cameras and servers a company depends on. I do this every day at KBH Construction.',
+  getT: 'Every IT service I can provide',
+  get: [["Help desk for your team", "One person to message when something stops working."], ["Computers, printers and devices", "New equipment made ready, old equipment kept useful."], ["Employees joining and leaving", "Access on the first day, and closed on the last day."], ["Microsoft 365 and email", "Company email that arrives, on every device."], ["Networks and Wi-Fi", "A stable connection, with guests kept apart from company files."], ["VPN and remote work", "Safe access to office files from home or from a site."], ["Cameras (CCTV)", "Cameras that record, and that you can check from your phone."], ["Servers and cloud", "Linux servers set up, updated and watched."], ["Domains, hosting and websites", "Your name on the internet, under your control."], ["Backup and recovery", "A copy you can really restore from."], ["Security basics", "The simple steps that close the most common doors."], ["IT planning and records", "Know what you have before you spend more."]],
   proofT: 'Tools I wrote for this work', proof: ['opensource-setup'],
-  faq: [['Do you work on site or remotely?','Services are remote, for clients in any country: domains, email, servers, VPN and Microsoft 365. On-site IT is what I do as an employee.'],
+  faq: [['Do you work on site or remotely?','Mostly remotely, for clients in any country. For computers, printers, cameras and Wi-Fi, a visit can be agreed on WhatsApp, depending on the city.'],
     ['Do you hold a CCNA certificate?','I completed the three Cisco Networking Academy CCNA courses (ITN, SRWE and ENSA) and Introduction to Cybersecurity. I do not claim the separate CCNA exam.'],
     ['Can you look after a system you did not build?','Yes. I start by writing down what you have, who has access and what is at risk, then fix the urgent items first.']] },
 ];
@@ -220,7 +215,7 @@ export const home = {
   read: [['Name','Amina Laurent'],['Number','6100000001'],['Country','France']],
   steps: [['Driver takes a photo','A passport, visa or iqama.'],['AI reads it','On the phone itself, with no typing.'],['A person checks','The driver corrects anything that is wrong.'],['Three papers are ready','Contract, manifest and inspection.']],
   alt3: 'Passenger list with an edit button beside each name', alt4: 'Transport contract, passenger manifest and vehicle inspection',
-  secT: 'Sectors I have served', secS: 'Each one has its own problems. These are the companies I built for.',
+  itT: ['IT Support','See every service'], secT: 'Sectors I have served', secS: 'Each one has its own problems. These are the companies I built for.',
   sec: [['als','Transport and Umrah','Al-Saleem Transport','Website in 11 languages, with WhatsApp booking and an AI assistant.','al-saleem-transport'],['ops','Bookings and trips','Al-Saleem Management System','Bookings, advances, trips, driver payments, alerts and invoices in one app.','al-saleem-management-system'],['mw','Accounting and audit','M.W. & Co.','Website in English and Arabic for audit, tax, accounting and secondment services.','mw-co'],['kbh','Construction','KBH Construction','Cash, bills, salaries and attendance in one app for the whole team.','kbh-records'],['mo','Interior decoration','Moalim Gypsum Board','Website in Arabic and English for gypsum board and decoration work in Makkah.','moalim-gypsum-board'],['ugc','Beauty and content','UGC Malaikeeeh','Video portfolio and studio app that help win PR packages from brands.','ugc-malaikeeeh'],['kas','Trip papers for drivers','Kashfi','Contract, passenger list and inspection from a passport photo.','kashfi']],
   workT: 'Systems I built that are in use today',
   rows: [['al-saleem-transport','Al-Saleem Transport','A licensed transport operator, where I ran bookings and IT','Clients from many countries, in 11 languages','A 154-page website with WhatsApp booking and an AI assistant that answers pilgrims in their own language. New enquiries arrived every day, through Google and ChatGPT.','Read the Al-Saleem Transport story'],
@@ -269,7 +264,7 @@ export const ar = {
   read: [['الاسم','Amina Laurent'],['الرقم','6100000001'],['الدولة','France']],
   steps: [['السائق يلتقط صورة','جواز أو تأشيرة أو إقامة.'],['الذكاء الاصطناعي يقرأها','على الهاتف نفسه، دون كتابة.'],['مراجعة بشرية','السائق يصحح أي خطأ.'],['ثلاث أوراق جاهزة','العقد وكشف الركاب والفحص.']],
   alt3: 'قائمة ركاب مع زر تعديل بجانب كل اسم', alt4: 'عقد النقل وكشف الركاب وفحص المركبة',
-  secT: 'قطاعات عملت معها', secS: 'لكل قطاع مشاكله. هذه هي الشركات التي بنيت لها.',
+  itT: ['الدعم التقني','شاهد كل الخدمات'], secT: 'قطاعات عملت معها', secS: 'لكل قطاع مشاكله. هذه هي الشركات التي بنيت لها.',
   sec: [['als','النقل والعمرة','السليم للنقل','موقع بـ11 لغة، مع حجز عبر واتساب ومساعد ذكي.','al-saleem-transport'],['ops','الحجوزات والرحلات','نظام إدارة السليم','الحجوزات والعربون والرحلات ومستحقات السائقين والتنبيهات والفواتير في تطبيق واحد.','al-saleem-management-system'],['mw','المحاسبة والمراجعة','M.W. & Co.','موقع بالعربية والإنجليزية لخدمات المراجعة والضرائب والمحاسبة وإعارة الكفاءات.','mw-co'],['kbh','المقاولات','شركة KBH للمقاولات','المصروفات والفواتير والرواتب والحضور في تطبيق واحد للفريق كله.','kbh-records'],['mo','الديكور الداخلي','معلم جبس بورد','موقع بالعربية والإنجليزية لأعمال الجبس بورد والديكور في مكة.','moalim-gypsum-board'],['ugc','التجميل وصناعة المحتوى','UGC Malaikeeeh','معرض فيديو وتطبيق استوديو يجلبان طرود العلامات التجارية.','ugc-malaikeeeh'],['kas','أوراق الرحلات للسائقين','كشفي','العقد وكشف الركاب والفحص من صورة الجواز.','kashfi']],
   workT: 'أنظمة بنيتها وتُستخدم اليوم',
   rows: [['al-saleem-transport','السليم للنقل','شركة نقل مرخصة توليت فيها الحجوزات وتقنية المعلومات','عملاء من دول كثيرة، بـ11 لغة','موقع من 154 صفحة مع حجز عبر واتساب ومساعد ذكاء اصطناعي يجيب المعتمرين بلغتهم. ووصلت استفسارات جديدة كل يوم عبر جوجل وشات جي بي تي.','اقرأ التفاصيل'],
@@ -392,3 +387,335 @@ export const desk = {
 export const itw = {
   en: ['IT support, every day','My IT work beside the apps and websites.',[['KBH Construction','Computers, printers, user accounts, Windows, Microsoft 365 and CCTV, as my daily job.'],['Al-Saleem Transport','Domain, Cloudflare DNS, hosting and business email with MX, SPF and DKIM.'],['M.W. & Co.','Ongoing technical support for the firm.'],['Networks','Three Cisco CCNA courses, with labs on VLAN, OSPF, NAT and ACL.'],['VPN and Linux','A VPN dashboard, a VPN user creator and a server setup tool, written by me.']],'See how I handle daily requests'],
   ar: ['الدعم التقني، كل يوم','عملي في تقنية المعلومات إلى جانب التطبيقات والمواقع.',[['شركة KBH للمقاولات','الأجهزة والطابعات وحسابات المستخدمين وويندوز ومايكروسوفت 365 والكاميرات، وهذا عملي اليومي.'],['السليم للنقل','الدومين وCloudflare DNS والاستضافة وبريد الشركة مع سجلات MX وSPF وDKIM.'],['M.W. & Co.','دعم تقني مستمر للمكتب.'],['الشبكات','دورات CCNA الثلاث من سيسكو، مع مختبرات VLAN وOSPF وNAT وACL.'],['VPN ولينكس','لوحة VPN وأداة لإنشاء مستخدميها وأداة لتجهيز الخوادم، كتبتها بنفسي.']],'شاهد كيف أتعامل مع الطلبات اليومية'] };
+
+// Everything on the IT Support page: [area, 0 remote / 1 remote or on site, one line, what it covers]
+export const itcat = {
+ "en": {
+  "t": "Every IT service I can provide",
+  "s": "Twelve areas, from one broken printer to the whole office.",
+  "tag": [
+   "Remote",
+   "Remote or on site"
+  ],
+  "g": [
+   [
+    "Help desk for your team",
+    1,
+    "One person to message when something stops working.",
+    [
+     "Windows and Office problems",
+     "Slow or frozen computers",
+     "Software installed and updated",
+     "Remote help on the screen, step by step"
+    ]
+   ],
+   [
+    "Computers, printers and devices",
+    1,
+    "New equipment made ready, old equipment kept useful.",
+    [
+     "New computers set up for each user",
+     "Printers and scanners on the network",
+     "Advice on repair, upgrade or replacement",
+     "A list of every device and who has it"
+    ]
+   ],
+   [
+    "Employees joining and leaving",
+    0,
+    "Access on the first day, and closed on the last day.",
+    [
+     "Account, email and permissions prepared",
+     "Shared folders by department",
+     "Accounts closed when someone leaves",
+     "A checklist, so nothing is forgotten"
+    ]
+   ],
+   [
+    "Microsoft 365 and email",
+    0,
+    "Company email that arrives, on every device.",
+    [
+     "Users, licences and mailboxes",
+     "Outlook, Teams and OneDrive set up",
+     "MX, SPF, DKIM and DMARC records",
+     "Email moved from an old provider"
+    ]
+   ],
+   [
+    "Networks and Wi-Fi",
+    1,
+    "A stable connection, with guests kept apart from company files.",
+    [
+     "Internet and Wi-Fi faults traced",
+     "Router and switch settings",
+     "VLANs and access rules",
+     "A simple map of your network"
+    ]
+   ],
+   [
+    "VPN and remote work",
+    0,
+    "Safe access to office files from home or from a site.",
+    [
+     "WireGuard and OpenVPN",
+     "A separate login for each person",
+     "See who is connected",
+     "Access removed when it is not needed"
+    ]
+   ],
+   [
+    "Cameras (CCTV)",
+    1,
+    "Cameras that record, and that you can check from your phone.",
+    [
+     "Camera with no picture",
+     "Recorder and storage checks",
+     "Viewing on phone and computer",
+     "Viewing rights for the right people"
+    ]
+   ],
+   [
+    "Servers and cloud",
+    0,
+    "Linux servers set up, updated and watched.",
+    [
+     "Ubuntu, Docker, Nginx and Caddy",
+     "HTTPS certificates",
+     "Self-hosted tools such as n8n and GitLab",
+     "Health checks and updates"
+    ]
+   ],
+   [
+    "Domains, hosting and websites",
+    0,
+    "Your name on the internet, under your control.",
+    [
+     "Domain and Cloudflare DNS",
+     "Hosting moves, planned around email",
+     "Website down or not secure",
+     "Accounts kept in your company’s name"
+    ]
+   ],
+   [
+    "Backup and recovery",
+    0,
+    "A copy you can really restore from.",
+    [
+     "Backup plan for files and databases",
+     "A copy kept away from the office",
+     "A test restore",
+     "Deleted files, where a copy exists"
+    ]
+   ],
+   [
+    "Security basics",
+    0,
+    "The simple steps that close the most common doors.",
+    [
+     "Two-step login",
+     "Permissions by role",
+     "Updates and old accounts reviewed",
+     "Suspicious emails explained to staff"
+    ]
+   ],
+   [
+    "IT planning and records",
+    1,
+    "Know what you have before you spend more.",
+    [
+     "A review of your present setup",
+     "What to buy, and what to leave",
+     "Talking to your internet and software suppliers",
+     "Written notes that stay with you"
+    ]
+   ]
+  ]
+ },
+ "ar": {
+  "t": "كل خدمات الدعم التقني التي أقدمها",
+  "s": "اثنا عشر مجالًا، من طابعة متعطلة إلى المكتب كله.",
+  "tag": [
+   "عن بُعد",
+   "عن بُعد أو في الموقع"
+  ],
+  "g": [
+   [
+    "مكتب مساعدة لفريقك",
+    1,
+    "شخص واحد تراسله عندما يتوقف شيء.",
+    [
+     "مشاكل ويندوز وأوفيس",
+     "الأجهزة البطيئة أو المتوقفة",
+     "تثبيت البرامج وتحديثها",
+     "مساعدة عن بُعد على الشاشة، خطوة بخطوة"
+    ]
+   ],
+   [
+    "الأجهزة والطابعات",
+    1,
+    "تجهيز الجديد، والمحافظة على القديم.",
+    [
+     "تجهيز جهاز لكل موظف جديد",
+     "الطابعات والماسحات على الشبكة",
+     "رأي في الإصلاح أو الترقية أو الاستبدال",
+     "قائمة بكل جهاز ومن يستخدمه"
+    ]
+   ],
+   [
+    "انضمام الموظفين ومغادرتهم",
+    0,
+    "الصلاحيات جاهزة في اليوم الأول، ومغلقة في اليوم الأخير.",
+    [
+     "الحساب والبريد والصلاحيات",
+     "مجلدات مشتركة لكل قسم",
+     "إغلاق الحسابات عند المغادرة",
+     "قائمة خطوات حتى لا يُنسى شيء"
+    ]
+   ],
+   [
+    "مايكروسوفت 365 والبريد",
+    0,
+    "بريد شركة يصل، وعلى كل جهاز.",
+    [
+     "المستخدمون والتراخيص وصناديق البريد",
+     "إعداد Outlook وTeams وOneDrive",
+     "سجلات MX وSPF وDKIM وDMARC",
+     "نقل البريد من مزود قديم"
+    ]
+   ],
+   [
+    "الشبكات والواي فاي",
+    1,
+    "اتصال مستقر، والضيوف بعيدون عن ملفات الشركة.",
+    [
+     "تتبّع أعطال الإنترنت والواي فاي",
+     "إعدادات الراوتر والسويتش",
+     "شبكات VLAN وقواعد الوصول",
+     "مخطط بسيط لشبكتك"
+    ]
+   ],
+   [
+    "VPN والعمل عن بُعد",
+    0,
+    "وصول آمن إلى ملفات المكتب من المنزل أو الموقع.",
+    [
+     "WireGuard وOpenVPN",
+     "دخول مستقل لكل شخص",
+     "معرفة من المتصل",
+     "إزالة الصلاحية عند انتهاء الحاجة"
+    ]
+   ],
+   [
+    "كاميرات المراقبة",
+    1,
+    "كاميرات تسجّل، وتشاهدها من هاتفك.",
+    [
+     "كاميرا بلا صورة",
+     "فحص جهاز التسجيل والتخزين",
+     "المشاهدة من الهاتف والكمبيوتر",
+     "صلاحيات المشاهدة لمن يحتاجها"
+    ]
+   ],
+   [
+    "الخوادم والسحابة",
+    0,
+    "خوادم لينكس مجهزة ومحدّثة وتحت المتابعة.",
+    [
+     "Ubuntu وDocker وNginx وCaddy",
+     "شهادات HTTPS",
+     "أدوات على خادمك مثل n8n وGitLab",
+     "فحص الحالة والتحديثات"
+    ]
+   ],
+   [
+    "الدومين والاستضافة والمواقع",
+    0,
+    "اسمك على الإنترنت، وتحت سيطرتك.",
+    [
+     "الدومين وإعدادات Cloudflare DNS",
+     "نقل الاستضافة دون إهمال البريد",
+     "موقع متوقف أو غير آمن",
+     "الحسابات باسم شركتك"
+    ]
+   ],
+   [
+    "النسخ الاحتياطي والاستعادة",
+    0,
+    "نسخة يمكنك فعلًا الاستعادة منها.",
+    [
+     "خطة نسخ للملفات وقواعد البيانات",
+     "نسخة خارج المكتب",
+     "تجربة استعادة",
+     "استرجاع المحذوف عند وجود نسخة"
+    ]
+   ],
+   [
+    "أساسيات الأمان",
+    0,
+    "خطوات بسيطة تغلق أكثر الأبواب شيوعًا.",
+    [
+     "الدخول بخطوتين",
+     "صلاحيات حسب الوظيفة",
+     "مراجعة التحديثات والحسابات القديمة",
+     "توعية الموظفين بالرسائل المشبوهة"
+    ]
+   ],
+   [
+    "التخطيط والتوثيق",
+    1,
+    "اعرف ما لديك قبل أن تنفق أكثر.",
+    [
+     "مراجعة وضعك الحالي",
+     "ما الذي تشتريه وما الذي تتركه",
+     "التواصل مع مزودي الإنترنت والبرامج",
+     "توثيق مكتوب يبقى معك"
+    ]
+   ]
+  ]
+ }
+};
+export const itways = {
+ "en": [
+  "Four ways to work together",
+  [
+   [
+    "Fix one problem",
+    "You describe it on WhatsApp. I find the cause, fix it and tell you what it was."
+   ],
+   [
+    "Set something up",
+    "A new office, email, VPN or server, with a written scope before the work starts."
+   ],
+   [
+    "Ongoing support",
+    "I look after your systems, and your team has one person to message."
+   ],
+   [
+    "Hire me full time",
+    "I am open to a full-time IT role, with a transferable iqama and 15 days’ notice."
+   ]
+  ]
+ ],
+ "ar": [
+  "أربع طرق للعمل معًا",
+  [
+   [
+    "حل مشكلة واحدة",
+    "تصفها على واتساب، فأجد السبب وأصلحه وأخبرك به."
+   ],
+   [
+    "تجهيز شيء جديد",
+    "مكتب أو بريد أو VPN أو خادم، مع نطاق مكتوب قبل البدء."
+   ],
+   [
+    "دعم مستمر",
+    "أتابع أنظمتك، ويجد فريقك شخصًا واحدًا يراسله."
+   ],
+   [
+    "وظيفة بدوام كامل",
+    "متاح لوظيفة في تقنية المعلومات، بإقامة قابلة لنقل الخدمات وإشعار 15 يومًا."
+   ]
+  ]
+ ]
+};

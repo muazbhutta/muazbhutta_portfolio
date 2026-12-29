@@ -1,7 +1,7 @@
 {
  "IT-Specialist": {
-  "role": "IT Specialist and AI Automation",
-  "sum": "IT specialist with a BS in Computer Science. I keep computers, networks and Microsoft 365 running, and I build AI automation that does a team’s repeated work.",
+  "role": "IT Specialist | AI Automation",
+  "sum": "IT specialist with a BS in Computer Science. I keep computers, printers, accounts and Microsoft 365 running, and I build AI automation that does a team’s repeated work.",
   "jobs": [
    [
     "IT & Design Specialist",
@@ -37,7 +37,9 @@
     "Frontend Developer Intern (ReactJS)",
     "Aug 2023 - Nov 2023",
     "ZeezSoft, remote",
-    []
+    [
+     "Front-end development with React. Certificate issued."
+    ]
    ]
   ],
   "skills": [
@@ -130,7 +132,9 @@
     "Frontend Developer Intern (ReactJS)",
     "Aug 2023 - Nov 2023",
     "ZeezSoft, remote",
-    []
+    [
+     "Front-end development with React. Certificate issued."
+    ]
    ]
   ],
   "skills": [
