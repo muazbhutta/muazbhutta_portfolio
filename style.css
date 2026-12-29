@@ -140,3 +140,4 @@ section>.fx{margin-top:40px}
 main{overflow-x:clip}
 @media(max-width:1023px){.top>.lang{display:block;border:0;padding:12px 0;font-size:16px;margin-inline-end:20px}.top .logo{margin-inline-end:auto}}
 .bar img{width:46px;height:46px;flex:none;border-radius:50%;box-shadow:inset 0 0 0 1px rgb(16 21 28/.1)}
+@media(max-height:480px){.bar,.bar.on{display:none}}
