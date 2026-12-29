@@ -20,6 +20,16 @@
       ],
       "destination": "https://www.muazbhutta.com/$1",
       "permanent": true
+    },
+    {
+      "source": "/cv/Muaz-Bhutta-CV-IT-Specialist.pdf",
+      "destination": "/cv/it-specialist/",
+      "permanent": false
+    },
+    {
+      "source": "/cv/Muaz-Bhutta-CV-Web-AI-Developer.pdf",
+      "destination": "/cv/web-ai-developer/",
+      "permanent": false
     }
   ],
   "headers": [
