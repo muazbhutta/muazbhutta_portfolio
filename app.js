@@ -17,7 +17,7 @@ const q=el('form','cf'),i=el('input');i.maxLength=500;i.placeholder=X.ph;i.setAt
 w.append(h,l,q,el('p','cn',X.note));host.append(w);
 let log=[],busy=false;try{log=JSON.parse(sessionStorage.getItem('chat')||'[]')}catch{}
 const keep=()=>{try{sessionStorage.setItem('chat',JSON.stringify(log.slice(-12)))}catch{}};
-const say=(r,t,link)=>{const p=el('p',r,t);p.dir='auto';if(link){p.append(document.createElement('br'));const a=el('a','',X.w);a.href=wa(link);p.append(a)}l.append(p);l.scrollTop=l.scrollHeight;return p};
+const say=(r,t,link)=>{const p=el('p',r,t.replace(/^\s*[-*] /gm,'• '));p.dir='auto';if(link){p.append(document.createElement('br'));const a=el('a','',X.w);a.href=wa(link);p.append(a)}l.append(p);l.scrollTop=l.scrollHeight;return p};
 /* Answers from the site’s own facts, used when the AI service cannot be reached. */
 const K=[[/^\s*(hi|hello|hey|salaa?m|ass?alam.{0,25}|aoa|good (morning|evening|afternoon)|مرحبا|أهلا|اهلا|السلام عليكم.{0,20}|صباح الخير|مساء الخير)[\s!.,،؟?]*$/i,'Hello! How can I help? Ask me about services, results, prices or hiring Muaz.','وعليكم السلام! كيف يمكنني مساعدتك؟','Walaikum assalam! Bataiye, main kaise madad kar sakta hoon? Services, results, price ya job ke baare mein poochein.'],
 [/^\s*(ok(ay)?[\s,]*)?(thanks?|thank you|shukri?ya|jazak.{0,20}|شكرا|شكرًا).{0,20}$/i,'You are welcome. For anything else, Muaz is one WhatsApp message away.','على الرحب والسعة. لأي سؤال آخر راسل معاذ على واتساب.','Khushi hui. Koi aur sawal ho to Muaz WhatsApp par mil jayenge.'],
@@ -66,7 +66,7 @@ async function ask(t,tap){t=t.trim();if(!t||busy)return;busy=true;s.disabled=tru
 say('b',X.hi);if(log.length)log.forEach(m=>say(m.role==='user'?'u':'b',m.text));else{const c=el('div','cs');X.s.forEach(t=>{const o=el('button','',t);o.type='button';o.onclick=()=>ask(t,1);c.append(o)});l.append(c)}
 q.addEventListener('submit',ev=>{ev.preventDefault();ask(i.value)});}
 /* Phone bar: shown between the first screen and the contact section */
-const bar=document.getElementById('bar');if(bar){const seen=new Set(),io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));bar.classList.toggle('on',!seen.size)});document.querySelectorAll('.hero .btns,.ph .btns,#chat,#employers .btns,#contact').forEach(n=>io.observe(n))}
+const bar=document.getElementById('bar');if(bar){const seen=new Set(),io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));bar.classList.toggle('on',!seen.size)});document.querySelectorAll('.hro,#done,.hb,.ph .btns,#chat,#employers .btns,#contact').forEach(n=>io.observe(n))}
 /* Link block above the footer: open on computers, folded on phones */
 if(matchMedia('(max-width:760px)').matches)document.querySelectorAll('.fl details').forEach(d=>d.open=false);else document.querySelectorAll('.fl summary').forEach(d=>d.tabIndex=-1);
 document.addEventListener('click',e=>{const m=document.querySelector('.menu[open]');if(m&&!m.contains(e.target))m.open=false});
