@@ -106,3 +106,5 @@ a.sc{text-decoration:none}.hw{margin-top:32px}
 @media(min-width:641px) and (max-width:720px){#work .desk,.pr1 .desk{zoom:.6}}
 @media(min-width:1000px) and (max-width:1340px){#work .desk{zoom:1}}
 @media(min-width:1000px) and (max-width:1200px){#work .desk{zoom:.76}}
+.wq{display:none}
+@media(max-width:640px){.idc{grid-template-columns:72px minmax(0,1fr) 50px}.wq{display:grid;place-items:center;width:50px;height:50px;border-radius:50%;background:var(--ac);color:#fff}.wq:active{background:var(--ac2)}.wq svg{width:26px}}

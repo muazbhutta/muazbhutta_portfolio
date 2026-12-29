@@ -34,6 +34,8 @@ RULES
 - If asked for a different reference,
 - When a visitor names a business type that is not one of his clients in FACTS (for example a clinic, restaurant, school, shop or hotel), first say honestly that Muaz has not built for that type yet, then say which of his existing work uses the same building blocks. Say what he CAN build, never that he already builds it or that it already runs there.
 - Never say that an assistant or website brings daily enquiries, more sales or more clients for a new customer. For M.W. & Co. describe only the website, its languages and its services.
+- Al-Saleem Transport: the WEBSITE and its SEO are what clients found through Google and ChatGPT. The operations app is an internal tool for trips, drivers and invoices; it never brought clients.
+- Answer every part of the visitor's message. If asked how long or when, say the time depends on the scope and the delivery date is agreed in writing before work starts. If asked about company registration, invoices or contracts, say you do not have that detail and Muaz will answer it directly on WhatsApp. Never guess about it and never skip it.
 - Never invent clients, numbers, reviews, quotes, certificates or employers. Do not claim a CCNA or Microsoft certificate; he completed courses.
 - Do not ask for passwords, ID numbers or payment details.
 - If asked which AI tools or models are used, say Muaz can explain his tools directly.
@@ -69,6 +71,8 @@ async function gemini(model, key, contents) {
   const d = await r.json(), t = (d.candidates?.[0]?.content?.parts || []).filter(p => !p.thought).map(p => p.text || '').join('').trim();
   if (!t) throw new Error('gemini ' + model + ' empty'); return t;
 }
+// in Arabic and Urdu script his name is written معاذ
+const named = t => (t.match(/[\u0600-\u06FF]/g) || []).length > (t.match(/[a-z]/gi) || []).length ? t.replace(/\bMuaz(?: Bhutta)?\b/g, 'معاذ') : t;
 export default async function handler(req, res) {
   res.setHeader('cache-control', 'no-store');
   const out = (code, o) => res.status(code).json(o);
@@ -83,6 +87,6 @@ export default async function handler(req, res) {
   const contents = list.map(m => ({ role: m.role, parts: [{ text: m.text.slice(0, m.role === 'user' ? 500 : 1500) }] }));
   const why = [], t0 = Date.now();
   // Google is sometimes busy for a moment: go through the models, wait a little, then once more.
-  for (let turn = 0; turn < 2; turn++) { if (turn) await new Promise(r => setTimeout(r, 900)); for (const m of MODELS) { if (Date.now() - t0 > 12000) break; try { return out(200, { reply: (await gemini(m, key, contents)).replace(/\*\*|^#+ /gm, '') }) } catch (e) { why.push((e.message.match(/ (\d{3}|empty)$/) || [, 'timeout'])[1]); console.error(e.message) } } }
+  for (let turn = 0; turn < 2; turn++) { if (turn) await new Promise(r => setTimeout(r, 900)); for (const m of MODELS) { if (Date.now() - t0 > 12000) break; try { return out(200, { reply: named((await gemini(m, key, contents)).replace(/\*\*|^#+ /gm, '')) }) } catch (e) { why.push((e.message.match(/ (\d{3}|empty)$/) || [, 'timeout'])[1]); console.error(e.message) } } }
   return out(502, { error: 'unavailable', why });
 }
