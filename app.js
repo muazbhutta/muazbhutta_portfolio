@@ -75,4 +75,11 @@ document.querySelectorAll('.menu a').forEach(n=>n.addEventListener('click',()=>n
 const lv=document.getElementById('live');if(lv&&API)new IntersectionObserver((es,o)=>{if(!es.some(e=>e.isIntersecting))return;o.disconnect();
   fetch('/api/live/').then(r=>r.ok?r.json():Promise.reject()).then(d=>{for(const x of d.sites){const li=lv.querySelector(`[data-h="${x.host}"]`);if(!li)continue;const o=li.querySelector('.lo');o.textContent=x.up?o.dataset.on:(AR?'لا يستجيب الآن':'Not answering');o.classList.add(x.up?'up':'down');}
     const m=Math.max(0,Math.round((Date.now()-new Date(d.at))/60000));document.getElementById('lw').textContent=AR?(m?`فُحصت قبل ${m} دقيقة.`:'فُحصت الآن.'):(m?`Checked ${m} minute${m>1?'s':''} ago.`:'Checked just now.')}).catch(()=>{})},{rootMargin:'300px'}).observe(lv);
+/* Project pictures open large, with next and back */
+const zo=[...document.querySelectorAll('.zo')];if(zo.length&&window.HTMLDialogElement){const d=document.createElement('dialog');d.className='zb';const im=document.createElement('img'),cap=document.createElement('p'),mk=(t,l,f)=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.setAttribute('aria-label',l);b.onclick=f;return b};let at=0,list=[];
+const go=i=>{at=(i+list.length)%list.length;const s=list[at].querySelector('img');im.src=s.src;im.alt=s.alt;cap.textContent=s.alt+'  '+(at+1)+' / '+list.length},nav=document.createElement('div');
+nav.append(mk(AR?'→':'←',AR?'السابق':'Back',()=>go(at-1)),cap,mk(AR?'←':'→',AR?'التالي':'Next',()=>go(at+1)),mk('×',AR?'إغلاق':'Close',()=>d.close()));d.append(im,nav);document.body.append(d);
+d.addEventListener('click',e=>{if(e.target===d)d.close()});d.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(at+(AR?-1:1));if(e.key==='ArrowLeft')go(at+(AR?1:-1))});
+let x0=null;im.addEventListener('touchstart',e=>{x0=e.touches.length===1?e.touches[0].clientX:null},{passive:true});im.addEventListener('touchend',e=>{if(x0===null)return;const m=e.changedTouches[0].clientX-x0;if(Math.abs(m)>50)go(at+((m<0)!==AR?1:-1))});
+zo.forEach(a=>a.addEventListener('click',e=>{e.preventDefault();list=[...a.closest('ul').querySelectorAll('.zo')];go(list.indexOf(a));d.showModal()}))}
 }
